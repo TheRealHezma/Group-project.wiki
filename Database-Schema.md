@@ -27,7 +27,7 @@
 | --- | --- | --- |
 | id  | integer | not null, primary key |
 | board\_id | integer | not null |
-| user\_id | integer | not null, unique |
+| user\_id | integer | not null |
 | created\_at | date |     |
 | updated\_at | date |     |
 
