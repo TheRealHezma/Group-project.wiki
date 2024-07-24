@@ -11,3 +11,13 @@
 | password | string | not null |
 | created\_at | date |     |
 | updated\_at | date |     |
+
+## _boards_
+| column name | data type | details |
+| --- | --- | --- |
+| id  | integer | not null, primary key |
+| owner\_id | integer | not null |
+| name | string | not null, unique |
+| description | string |     |
+| created\_at | date |     |
+| updated\_at | date |     |
