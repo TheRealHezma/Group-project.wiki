@@ -22,7 +22,14 @@
 | created\_at | date |     |
 | updated\_at | date |     |
 
-
+## users_in_board
+| column name | data type | details |
+| --- | --- | --- |
+| id  | integer | not null, primary key |
+| board\_id | integer | not null |
+| user\_id | integer | not null, unique |
+| created\_at | date |     |
+| updated\_at | date |     |
 
 ## _lists_
 | column name | data type | details |
