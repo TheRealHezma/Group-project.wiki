@@ -1,13 +1,12 @@
-## TaskWave User Stories
 TaskWave is an easy to use and feature-rich kanban board style system. It allows teams to collaborate and track tasks, projects and progress all in one place.
 
-## _Signup_
+# Signup
 
-## _Login_
+# Login
 
-## _Demo User_
+# Demo User
 **As a first-time user who just wants to try out TaskWave, I want to be able to login as a demo user with a single button click on the login and signup form, so that I can explore the site features without having to signup.**
-### Questions
+### _Questions_
 * Will the user be able to create a board?
     * Yes, in order to demonstrate the features this is necessary.
 * Will the user be able to create lists?
