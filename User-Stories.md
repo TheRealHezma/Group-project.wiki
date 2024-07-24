@@ -54,7 +54,42 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 
 ### _Cards_
 
+Cards (must be logged in)
+
+  Questions: 
+ Will card creation be in modal form or a separate page?
+Should delete be a button on the comment that the creator can click or should it be a modal? Also, should there be a confirmation button so cards aren’t accidentally deleted?
+
+
+* As a user, I should be able to view all cards on a board/list.
+
+* As a user, when I click on a card, i should be redirected to the info page of the specific card so I can see the comments. Ex: ‘/cards/:id’
+
+* As a user, I want to be able to create a card on an associated board/list. After creating card, I should be redirect to board page so I can see all of the cards associated to the board/list. 
+
+* As a user, I should be able to update a card and the changes are shown to all other users. After updating, I should be redirected to the specific card page. 
+
+* As a user, I should be able to delete a card so it is removed from a board/list and no longer shows up for any users.
+
+(Optional extra)
+* As a user and the owner of a board, I should be able to assign cards to another user to complete
+
+* As a user, I should be able to mark cards of most importance with “!”.
+Possibly change border color to red/yellow. 
+
 
 
 
 ### _Comments_
+Comments (must be logged in)
+
+* As a user, I want to be able to view all comments on a card.
+
+* As a user, I want to be able to create comments on a card if logged-in. 
+
+* As a user, I want to be able to update a comment if I’m the owner of a comment. 
+
+* As a user, I want to be able to delete comments from a card if I’m the owner. 
+
+(optional) 
+* As a user, I want to be able to  up/down vote comments as to bring more attention to it. 
