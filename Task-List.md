@@ -14,4 +14,4 @@
 Any time a doc is done, feel free to ask for review
 Sooner planning docs are approved, sooner you can start coding
 
-[See Interactive Task List on Issue Here](https://github.com/TheRealHezma/Group-project/issues/3)
+## [See Interactive Task List on Issue Here](https://github.com/TheRealHezma/Group-project/issues/3)
