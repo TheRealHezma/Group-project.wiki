@@ -1,7 +1,7 @@
 # TaskWave is a Fresh Take on the Kanban Board System
 # [[Task List]]
 
-# [[Feature List]]
+# [[Features List]]
 
 # [[Database Schema]]
 
