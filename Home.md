@@ -20,10 +20,7 @@
 * Users should be able to view all comments on a card.
 * Users should be able to create comments on a card.
 * Users should be able to update/delete comments from a card.
-* Bonus: Labels
-* Users should be able to view all labels on a card.
-* Users should be able to create labels for cards and add them.
-* Users should be able to update/delete labels from cards.
+
 
 
 ## Database Schema:
