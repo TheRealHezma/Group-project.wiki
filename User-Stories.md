@@ -22,7 +22,7 @@ Since it is a Demo user, no.
 Will the user be able to pin a Story?
 Since it is a Demo user, no.
 
-### _Boards_
+## _Boards_
 # Create Board
 - As an authorized user, I want to be able to create a new board so that I can organize my project or workflow.
     - Will a user be able to create a new board?
@@ -52,7 +52,7 @@ Since it is a Demo user, no.
     - Will an authorized user be able to edit or delete a board?
         No, only the board creator can edit or delete a board.
 
-### _Lists_
+## _Lists_
 
 - As an authorized user and creator of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.
     - Will a board creator be able to create lists to be named and arranged as they want?
@@ -68,7 +68,7 @@ Since it is a Demo user, no.
     - Will a creator of a board be able to edit or delete lists on a board they created?
         Yes, a creator of a board will be able to edit or delete lists on a board they created.
 
-### _Cards_
+## _Cards_
 
 (must be logged in)
 
