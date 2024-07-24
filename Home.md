@@ -73,8 +73,14 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 ### _Lists_
 
 - As an authorized user and creator of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.
+    - Will a board creator be able to create lists to be named and arranged as they want?
+        Yes, a board creator will be able to create lists within a board they created as well as name and organize them as they want.
+    - Will a user be able to create lists to be named and arranged as they want?
+        A user will be able to create lists only if they are given permission by the board creator.
 
 - As an authorized user I want to be able to view the lists within a board where I am a member so that I can understand the work flow and see what the progress is.
+    - Will an authorized user be able to view the lists within a board that they are a member of/
+        Yes, an authorized user can see the lists on any board that they have been added to.
 
 
 
