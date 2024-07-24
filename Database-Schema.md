@@ -39,3 +39,14 @@
 | board\_id | integer | not null |
 | created\_at | date |     |
 | updated\_at | date |     |
+
+## other 
+
+| column name | data type | details |
+| --- | --- | --- |
+| id  | integer | not null, primary key |
+| title | string | not null |
+| list\_id | integer | not null |
+| description | string | not null |
+| created\_at | date |     |
+| updated\_at | date |     |
