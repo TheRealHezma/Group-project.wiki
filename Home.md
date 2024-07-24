@@ -96,4 +96,14 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 
 
 
+## API Backend Routes:
 
+
+## Frontend Routes:
+
+
+## Wireframe:
+
+
+
+## Redux Store:
