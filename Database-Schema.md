@@ -22,7 +22,7 @@
 | created\_at | date |     |
 | updated\_at | date |     |
 
-## users_in_board
+## _users_in_board_
 | column name | data type | details |
 | --- | --- | --- |
 | id  | integer | not null, primary key |
