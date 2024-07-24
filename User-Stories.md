@@ -7,17 +7,17 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 
 ### _Demo User_
 **As a first-time user who just wants to try out TaskWave, I want to be able to login as a demo user with a single button click on the login and signup form, so that I can explore the site features without having to signup.**
-Questions
-Will the user be able to create a Story?
-Since it is a Demo user, no.
-Will the user be able to give Cheers?
-Since it is a Demo user, no.
-What routes should we use for the Demo user?
-The Demo user will have access to the “/“ homepage.
-The Demo user will have access to a Demo “/users/demo” profile page.
-Will the user be able to view Stories?
-The Demo user will be able to view Stories.
-Will the user be able to comment on Stories?
+## Questions
+* Will the user be able to create a Story?
+* Since it is a Demo user, no.
+* Will the user be able to give Cheers?
+* Since it is a Demo user, no.
+* What routes should we use for the Demo user?
+* The Demo user will have access to the “/“ homepage.
+* The Demo user will have access to a Demo “/users/demo” profile page.
+* Will the user be able to view Stories?
+* The Demo user will be able to view Stories.
+* Will the user be able to comment on Stories?
 Since it is a Demo user, no.
 Will the user be able to pin a Story?
 Since it is a Demo user, no.
