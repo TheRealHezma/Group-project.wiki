@@ -27,6 +27,7 @@
 
 
 ## Schema will go here:
+![image](https://github.com/user-attachments/assets/08ffd19b-4552-4b04-a41c-175dac2c1169)
 
 
 
