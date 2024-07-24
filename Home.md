@@ -64,7 +64,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
     - Will an authorized user be able to edit or delete a board?
         No, only the board creator can edit or delete a board.
 
-## _Lists_
+### _Lists_
 
 - As an authorized user and creator of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.
 
@@ -72,12 +72,12 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 
 
 
-## _Cards_
+### _Cards_
 
 
 
 
-## _Comments_
+### _Comments_
 
 
 
