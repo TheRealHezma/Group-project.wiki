@@ -6,7 +6,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 ### _Login_
 
 ### _Demo User_
-As a first-time user who just wants to demo Meadium, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Medium without having to go through the trouble of creating a new account.
+**As a first-time user who just wants to try out TaskWave, I want to be able to login as a demo user with a single button click on the login and signup form, so that I can explore the site features without having to signup.**
 Questions
 Will the user be able to create a Story?
 Since it is a Demo user, no.
