@@ -79,8 +79,13 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
         A user will be able to create lists only if they are given permission by the board creator.
 
 - As an authorized user I want to be able to view the lists within a board where I am a member so that I can understand the work flow and see what the progress is.
-    - Will an authorized user be able to view the lists within a board that they are a member of/
+    - Will an authorized user be able to view the lists within a board that they are a member of.
         Yes, an authorized user can see the lists on any board that they have been added to.
+
+- As an authorized user and creator of a board, I want to be able to edit or delete lists on a board that I created.
+    - Will a creator of a board be able to edit or delete lists on a board they created?
+        Yes, a creator of a board will be able to edit or delete lists on a board they created.
+
 
 
 
