@@ -4,11 +4,6 @@
 
 
 
-## Database Schema:
-![image](https://github.com/user-attachments/assets/08ffd19b-4552-4b04-a41c-175dac2c1169)
-
-
-
 ## User Stories will go here:
 
 ## TaskWave User Stories
