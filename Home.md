@@ -1,5 +1,5 @@
 # TaskWave is a Fresh Take on the Kanban Board System
-[[Task List]]
+#[[Task List]]
 
 
 
