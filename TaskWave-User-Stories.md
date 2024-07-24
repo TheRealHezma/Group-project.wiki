@@ -34,26 +34,28 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
    * Will a user be able to view any board they created?
         * Yes, a user, when logged in, will be able to view any boards they have created.
 ## Update/Delete Board
-****As a board owner, I want to be able to edit and delete a board I created.
+**As a board owner, I want to be able to edit and delete a board I create**d.
     * Will a board owner be able to edit a board they created?
         * Yes a board owner can edit a board they created.
     - Will a board owner be able to delete a board they created?
         * Yes a board owner can delete a board they created.
-- As an authorized user and creator of a board, I want to be able to add team members so that they can access the board.
+## Add members to board and grant permissions
+As an authorized user and creator of a board, I want to be able to add team members so that they can access the board.
     - Will a user be able to add team members that are signed up to thier board as collaborators?
         * Yes, a board owner will be able to add team members to their board using the username of signed up users.
     - Will a board owner be able to add team members that haven't signed up yet to their board as collaborators?
         * No, a board owner will not be able to add team members unless they have signed up for an account first.
 
-- As an authorized user and creator of a board, I want to be able to control the permissions of other team members so that I can delegate some of my authority.
+As an authorized user and creator of a board, I want to be able to control the permissions of other team members so that I can delegate some of my authority.
     - Will a board creator be able to grant and revoke permissions of other team members of a board?
-        Yes, a board creator will be able to grant and revoke permissions.
+        * Yes, a board creator will be able to grant and revoke permissions.
 
+## User Access to Boards
 - As an authorized user and member of a board, I want to be able to access and view the board so that I can be in the loop on task assignments and progress.
     - Will an authorized user be able to access and view a board and its content when logged in?
-        Yes, an authorized user who is given access by the board owner will be able to access and view a board and its content when logged in.
+        * Yes, an authorized user who is given access by the board owner will be able to access and view a board and its content when logged in.
     - Will an authorized user be able to edit or delete a board?
-        No, only the board creator can edit or delete a board.
+        * No, only the board creator can edit or delete a board.
 
 ## _Lists_
 
