@@ -25,7 +25,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 * Will the user be able to pin a Story?
     * Since it is a Demo user, no.
 
-## _Boards_
+# _Boards_
 # Create Board
 - As an authorized user, I want to be able to create a new board so that I can organize my project or workflow.
     - Will a user be able to create a new board?
