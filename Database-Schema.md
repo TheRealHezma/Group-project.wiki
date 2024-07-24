@@ -6,7 +6,7 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id  | integer | not null, primary key |
-| username/ | string | not null |
+| username | string | not null |
 | email | string | not null, unique |
 | password | string | not null |
 | created\_at | date |     |
