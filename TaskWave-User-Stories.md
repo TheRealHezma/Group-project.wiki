@@ -28,13 +28,14 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 # Boards
 ## Create Board
 **As an authorized user, I want to be able to create a new board so that I can organize my project or workflow.**
+### _Questions_
 * Will a user be able to create a new board?
      * Yes, any authorized user can create a new board.
-
 * Will a user be able to view any board they created?
     * Yes, a user, when logged in, will be able to view any boards they have created.
 ## Update/Delete Board
 **As a board owner, I want to be able to edit and delete a board I created.**
+### _Questions_
 * Will a board owner be able to edit a board they created?
     * Yes a board owner can edit a board they created.
 * Will a board owner be able to delete a board they created?
@@ -42,17 +43,20 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 
 ## Add members to board and grant permissions
 **As an authorized user and creator of a board, I want to be able to add team members so that they can access the board.**
+### _Questions_
 * Will a user be able to add team members that are signed up to their board as collaborators?
     * Yes, a board owner will be able to add team members to their board using the username of signed up users.
 * Will a board owner be able to add team members that haven't signed up yet to their board as collaborators?
     * No, a board owner will not be able to add team members unless they have signed up for an account first.
 
-As an authorized user and creator of a board, I want to be able to control the permissions of other team members so that I can delegate some of my authority.
+**As an authorized user and creator of a board, I want to be able to control the permissions of other team members so that I can delegate some of my authority.**
+### _Questions_
 * Will a board creator be able to grant and revoke permissions of other team members of a board?
     * Yes, a board creator will be able to grant and revoke permissions.
 
 ## User Access to Boards
 **As an authorized user and member of a board, I want to be able to access and view the board so that I can be in the loop on task assignments and progress.**
+### _Questions_
 * Will an authorized user be able to access and view a board and its content when logged in?
     * Yes, an authorized user who is given access by the board owner will be able to access and view a board and its content when logged in.
 * Will an authorized user be able to edit or delete a board?
@@ -61,12 +65,14 @@ As an authorized user and creator of a board, I want to be able to control the p
 # Lists
 ## Create a List
 **As an authorized user and creator of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.**
+### _Questions_
 * Will a board creator be able to create lists to be named and arranged as they want?
     * Yes, a board creator will be able to create lists within a board they created as well as name and organize them as they want.
 * Will a user be able to create lists to be named and arranged as they want?
     * A user will be able to create lists only if they are given permission by the board creator.
 ## View Lists
 **As an authorized user I want to be able to view the lists within a board where I am a member so that I can understand the work flow and see what the progress is.**
+### _Questions_
 * Will an authorized user be able to view the lists within a board that they are a member of?
     * Yes, an authorized user can see the lists on any board that they have been added to.
 
@@ -75,15 +81,10 @@ As an authorized user and creator of a board, I want to be able to control the p
     * Yes, a creator of a board will be able to edit or delete lists on a board they created.
 
 ## _Cards_
-
 (must be logged in)
-
-  Questions: 
- Will card creation be in modal form or a separate page?
-Should delete be a button on the comment that the creator can click or should it be a modal? Also, should there be a confirmation button so cards aren’t accidentally deleted?
-
-
-* As a user, I want to be able to view all cards on a board/list so that I can understand the workflow and collaborate with the team.
+## Create a Card
+**As a user, I want to be able to view all cards on a board/list so that I can understand the workflow and collaborate with the team.**
+### _Questions_
      * Will an authorized user be able to view all cards on a board they are added to?
          Yes, a logged in user who is added to a board will be able to view all cards on the board.
 
