@@ -5,9 +5,25 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 
 ### _Login_
 
-
+### _Demo User_
+As a first-time user who just wants to demo Meadium, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Medium without having to go through the trouble of creating a new account.
+Questions
+Will the user be able to create a Story?
+Since it is a Demo user, no.
+Will the user be able to give Cheers?
+Since it is a Demo user, no.
+What routes should we use for the Demo user?
+The Demo user will have access to the “/“ homepage.
+The Demo user will have access to a Demo “/users/demo” profile page.
+Will the user be able to view Stories?
+The Demo user will be able to view Stories.
+Will the user be able to comment on Stories?
+Since it is a Demo user, no.
+Will the user be able to pin a Story?
+Since it is a Demo user, no.
 
 ### _Boards_
+# Create Board
 - As an authorized user, I want to be able to create a new board so that I can organize my project or workflow.
     - Will a user be able to create a new board?
         Yes, any authorized user can create a new board.
@@ -54,14 +70,16 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 
 ### _Cards_
 
-Cards (must be logged in)
+(must be logged in)
 
   Questions: 
  Will card creation be in modal form or a separate page?
 Should delete be a button on the comment that the creator can click or should it be a modal? Also, should there be a confirmation button so cards aren’t accidentally deleted?
 
 
-* As a user, I should be able to view all cards on a board/list.
+* As a user, I want to be able to view all cards on a board/list so that I can understand the workflow and collaborate with the team.
+     * Will an authorized user be able to view all cards on a board they are added to?
+         Yes, a logged in user who is added to a board will be able to view all cards on the board.
 
 * As a user, when I click on a card, i should be redirected to the info page of the specific card so I can see the comments. Ex: ‘/cards/:id’
 
