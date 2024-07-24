@@ -21,3 +21,14 @@
 | description | string |     |
 | created\_at | date |     |
 | updated\_at | date |     |
+
+
+
+## _lists_
+| column name | data type | details |
+| --- | --- | --- |
+| id  | integer | not null, primary key |
+| name | string | not null |
+| board\_id | integer | not null |
+| created\_at | date |     |
+| updated\_at | date |     |
