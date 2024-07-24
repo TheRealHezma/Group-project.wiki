@@ -1,4 +1,4 @@
-# TaskWave is a Fresh Take on the kanban Board System
+# TaskWave is a Fresh Take on the Kanban Board System
 
 ## Feature list will go here:
 
