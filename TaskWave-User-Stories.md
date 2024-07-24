@@ -47,23 +47,23 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
         * No, a board owner will not be able to add team members unless they have signed up for an account first.
 
 As an authorized user and creator of a board, I want to be able to control the permissions of other team members so that I can delegate some of my authority.
-    * Will a board creator be able to grant and revoke permissions of other team members of a board?
-        * Yes, a board creator will be able to grant and revoke permissions.
+* Will a board creator be able to grant and revoke permissions of other team members of a board?
+    * Yes, a board creator will be able to grant and revoke permissions.
 
 ## User Access to Boards
 **As an authorized user and member of a board, I want to be able to access and view the board so that I can be in the loop on task assignments and progress.**
-    * Will an authorized user be able to access and view a board and its content when logged in?
-        * Yes, an authorized user who is given access by the board owner will be able to access and view a board and its content when logged in.
-    * Will an authorized user be able to edit or delete a board?
-        * No, only the board creator can edit or delete a board.
+* Will an authorized user be able to access and view a board and its content when logged in?
+    * Yes, an authorized user who is given access by the board owner will be able to access and view a board and its content when logged in.
+* Will an authorized user be able to edit or delete a board?
+    * No, only the board creator can edit or delete a board.
 
 ## _Lists_
 
 **As an authorized user and creator of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.**
-    * Will a board creator be able to create lists to be named and arranged as they want?
-        * Yes, a board creator will be able to create lists within a board they created as well as name and organize them as they want.
-    * Will a user be able to create lists to be named and arranged as they want?
-        * A user will be able to create lists only if they are given permission by the board creator.
+**** Will a board creator be able to create lists to be named and arranged as they want?
+       * Yes, a board creator will be able to create lists within a board they created as well as name and organize them as they want.
+* Will a user be able to create lists to be named and arranged as they want?
+    * A user will be able to create lists only if they are given permission by the board creator.
 
 **As an authorized user I want to be able to view the lists within a board where I am a member so that I can understand the work flow and see what the progress is.**
     * Will an authorized user be able to view the lists within a board that they are a member of.
