@@ -3,6 +3,8 @@
 
 # [[Features List]]
 
+# [[User Stories]]
+
 # [[Database Schema]]
 
 # [[API Backend Routes]]
