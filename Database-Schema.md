@@ -51,6 +51,16 @@
 | created\_at | date |     |
 | updated\_at | date |     |
 
+## _card_tasks_
+| column name | data type | details |
+| --- | --- | --- |
+| id  | integer | not null, primary key |
+| card\_id | integer | not null |
+| description | string | not null |
+| completed | boolean | not null |
+| created\_at | date |     |
+| updated\_at | date |     |
+
 ## _comments_
 | column name | data type | details |
 | --- | --- | --- |
