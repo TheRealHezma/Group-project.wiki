@@ -9,8 +9,8 @@
 # [[Frontend Routes]]
 
 
-## Wireframe:
+# [[Wireframe]]
 
 
 
-## Redux Store:
+# [[Redux Store]]
