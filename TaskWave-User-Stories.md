@@ -29,7 +29,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 ## Create Board
 **As an authorized user, I want to be able to create a new board so that I can organize my project or workflow.**
     - Will a user be able to create a new board?
-        * Yes, any authorized user can create a new board.
+         Yes, any authorized user can create a new board.
 
    -  Will a user be able to view any board they created?
         Yes, a user, when logged in, will be able to view any boards they have created.
