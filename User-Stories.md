@@ -51,3 +51,10 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 - As an authorized user and creator of a board, I want to be able to edit or delete lists on a board that I created.
     - Will a creator of a board be able to edit or delete lists on a board they created?
         Yes, a creator of a board will be able to edit or delete lists on a board they created.
+
+### _Cards_
+
+
+
+
+### _Comments_
