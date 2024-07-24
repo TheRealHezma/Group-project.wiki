@@ -35,10 +35,10 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
         * Yes, a user, when logged in, will be able to view any boards they have created.
 ## Update/Delete Board
 **As a board owner, I want to be able to edit and delete a board I created.**
-    * Will a board owner be able to edit a board they created?
-        * Yes a board owner can edit a board they created.
-    * Will a board owner be able to delete a board they created?
-        * Yes a board owner can delete a board they created.
+* Will a board owner be able to edit a board they created?
+    * Yes a board owner can edit a board they created.
+* Will a board owner be able to delete a board they created?
+     * Yes a board owner can delete a board they created.
 ## Add members to board and grant permissions
 **As an authorized user and creator of a board, I want to be able to add team members so that they can access the board.**
     * Will a user be able to add team members that are signed up to thier board as collaborators?
