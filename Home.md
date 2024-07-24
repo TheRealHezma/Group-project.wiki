@@ -3,16 +3,10 @@
 
 
 
+# [[API Backend Routes]]
 
 
-
-
-
-
-[[API Backend Routes]]
-
-
-[[Frontend Routes]]
+# [[Frontend Routes]]
 
 
 ## Wireframe:
