@@ -40,7 +40,7 @@
 | created\_at | date |     |
 | updated\_at | date |     |
 
-## other 
+## _cards_ 
 
 | column name | data type | details |
 | --- | --- | --- |
