@@ -1,6 +1,6 @@
 # TaskWave is a Fresh Take on the Kanban Board System
 
-## Feature list will go here:
+## Feature List:
 
 ### Boards
 * Users should be able to view their created boards.
