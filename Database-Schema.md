@@ -50,3 +50,14 @@
 | description | string | not null |
 | created\_at | date |     |
 | updated\_at | date |     |
+
+## _comments_
+| column name | data type | details |
+| --- | --- | --- |
+| id  | integer | not null, primary key |
+| user\_id | integer | not null |
+| card\_id | integer | not null |
+| content | string | not null |
+| description | string | not null |
+| created\_at | date |     |
+| updated\_at | date |     |
