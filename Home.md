@@ -35,6 +35,12 @@
 ## TaskWave User Stories
 TaskWave is an easy to use and feature-rich kanban board style system. It allows teams to collaborate and track tasks, projects and progress all in one place.
 
+### _Signup_
+
+### _Login_
+
+
+
 ### _Boards_
 - As an authorized user, I want to be able to create a new board so that I can organize my project or workflow.
     - Will a user be able to create a new board?
