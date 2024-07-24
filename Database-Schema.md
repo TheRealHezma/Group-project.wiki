@@ -1,3 +1,13 @@
 ## Database Schema:
 
 ![image](https://github.com/user-attachments/assets/b0c4ad3e-8813-48fb-b4cd-cbb1a0b4624c)
+
+#users
+| column name | data type | details |
+| --- | --- | --- |
+| id  | integer | not null, primary key |
+| username/ | string | not null |
+| email | string | not null, unique |
+| password | string | not null |
+| created\_at | date |     |
+| updated\_at | date |     |
