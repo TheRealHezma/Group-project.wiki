@@ -1,4 +1,4 @@
-TaskWave is an easy to use and feature-rich kanban board style system. It allows teams to collaborate and track tasks, projects and progress all in one place.
+### **TaskWave is an easy to use and feature-rich kanban board style system. It allows teams to collaborate and track tasks, projects and progress all in one place.**
 
 # Signup
 ### **As an unauthorized user, I want to be able to signup to use the app via a modal that allows me to create a username and password to login**
