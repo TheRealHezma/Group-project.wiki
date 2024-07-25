@@ -116,19 +116,22 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
     * Yes, as a logged in user and member of the board the user will be able to click on a card and be redirected to the info modal/view of the specific card so I can see the comments and details on the card.
 ### _Acceptance Criteria_
 ## Create a Card
+**As a user, I want to be able to create a card on an associated board/list. After creating card, I should be redirect to board page so I can see all of the cards associated to the board/list. **
 ### _Questions_
-* As a user, I want to be able to create a card on an associated board/list. After creating card, I should be redirect to board page so I can see all of the cards associated to the board/list. 
-## Edit and Delete Card
-### _Questions_
-* As a user, I should be able to update a card and the changes are shown to all other users. After updating, I should be redirected to the specific card page. 
+* Will a logged in user be able to create a card on a board/list where they are a member?
+   * Yes, logged in users can create cards on a board/list where they are a member.
 
-* As a user, I should be able to delete a card so it is removed from a board/list and no longer shows up for any users.
+## Edit and Delete Card
+**As a user, I should be able to edit or delete a card so it is removed from a board/list and no longer shows up for any users.**
+### _Questions_
+* Will a logged in user be able to update a card on a board where they are a member?
+   * Only if the user is the board owner, the card was created by the user or if the user has been assigned to a card by the board owner.
+
 ### _Acceptance Criteria_
 
 
 
-### _Comments_
-Comments (must be logged in)
+## Comments
 
 * As a user, I want to be able to view all comments on a card.
 
