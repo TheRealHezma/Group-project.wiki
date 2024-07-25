@@ -103,7 +103,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 ### _Questions_
 * Will a creator of a board be able to edit or delete lists on a board they created?
     * Yes, a creator of a board will be able to edit or delete lists on a board they created.
-* Will any member be able to delete a board?
+* Will any member be able to delete a list?
    * No, only the owner can delete a board.
 ### _Acceptance Criteria_
 # Cards
@@ -125,7 +125,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 ### **As a user, I should be able to edit or delete a card so it is removed from a board/list and no longer shows up for any users.**
 ### _Questions_
 * Will a logged in user be able to update a card on a board where they are a member?
-   * Only if the user is the board owner, the card was created by the user or if the user has been assigned to a card by the board owner.
+   * Only if the user is the board owner or has the appropriate permissions.
 
 ### _Acceptance Criteria_
 
