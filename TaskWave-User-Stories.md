@@ -81,7 +81,7 @@
 * Will a board owner be able to delete a board they created?
      * Yes a board owner can delete a board they created.
 ### _Acceptance Criteria_
-1. Given that I am a logged-in user
+1. Given that I am a logged-in user and the board owner/creator
     * When I update a board I will be shown a form to make changes and save
     * When I save it, my changes will be visible
     * When I delete a board
@@ -96,7 +96,7 @@
 * Will a board owner be able to add team members that haven't signed up yet to their board as collaborators?
     * No, a board owner will not be able to add team members unless they have signed up for an account first.
 ### _Acceptance Criteria_
-1. As a logged-in user
+1. As a logged-in user and board owner/creator
     * When I add a member to my board by registered username
     * The user will be listed as a member and they will have access to the board and its content
 ### **As an authorized user and creator of a board, I want to be able to control the permissions of other team members so that I can delegate some of my authority.**
@@ -115,11 +115,11 @@
     * No, only the board creator can edit or delete a board.
 ### _Acceptance Criteria_
 1. If I am a user who is not signed up
-    * I will not be able to view any boards
+    * I will not be able to view any boards nor their content
 2. If I am a user that is not a member of a board or the creator of a board
-    * I will not be able to view the board
+    * I will not be able to view the board nor its content
 3. If I am a logged-in user
-    * I will be able to view any board that I created or that I am a member of
+    * I will be able to view any board that I created or that I am a member of in addition to its content
 # Lists
 ## Create a List
 ### **As an authorized user and creator of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.**
