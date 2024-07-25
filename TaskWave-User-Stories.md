@@ -8,7 +8,7 @@
 * What information will the user provide to sign up?
      * The user will provide an email address, first name, last name, and preferred password on a clearly laid-out form.
 * What happens if the user provides invalid data?
-     * If the user provides invalid data, the form will display error messages for each invalid field and repopulate with the valid data. This allows the user to easily correct the errors and continue the signup process.
+     * If the user provides invalid data, the form will display error messages for each invalid field and the submit button will be inactive. This allows the user to easily correct the errors and continue the signup process.
 # Login
 ### **As an unauthenticated user, I want to be able to login to the website via a form, so that I can access my account and boards.**
 ### _Questions_
@@ -48,11 +48,10 @@
    * No, the Demo user will not be able to view other boards.
 * Will the user be able to create lists?
     * Yes, demo user will be able to create cards on the demo boards.
-* Will the user be able to comment on boards?
-    * Only on the board they created or that exist on the demo account.
 * Will the user be able to create cards?
     * Yes, demo user will be able to create cards on the demo boards.
-
+* Will the user be able to comment on boards?
+    * Only on the board they created or that exist on the demo account.
 # Boards
 ## Create Board
 ### **As an authorized user, I want to be able to create a new board so that I can organize my project or workflow.**
@@ -88,7 +87,7 @@
     * I will be prompted a second time before deletion
     * After I click confirm
     * The board and all of its content will be deleted
-## Add members to board and grant permissions
+## Add members to board
 ### **As an authorized user and creator of a board, I want to be able to add team members so that they can access the board.**
 ### _Questions_
 * Will a user be able to add team members that are signed up to their board as collaborators?
@@ -99,14 +98,6 @@
 1. As a logged-in user and board owner/creator
     * When I add a member to my board by registered username
     * The user will be listed as a member and they will have access to the board and its content
-### **As an authorized user and creator of a board, I want to be able to control the permissions of other team members so that I can delegate some of my authority.**
-### _Questions_
-* Will a board creator be able to grant and revoke permissions of other team members of a board?
-    * Yes, a board creator will be able to grant and revoke permissions.
-### _Acceptance Criteria_
-1. As a logged-in user
-    * When the board owner/creator assigns members to cards, they will have editing permissions on that card
-## User Access to Boards
 ### **As an authorized user and member of a board, I want to be able to access and view the board so that I can be in the loop on task assignments and progress.**
 ### _Questions_
 * Will an authorized user be able to access and view a board and its content when logged in?
@@ -126,12 +117,12 @@
 ### _Questions_
 * Will a board creator be able to create lists to be named and arranged as they want?
     * Yes, a board creator will be able to create lists within a board they created as well as name and organize them as they want.
-* Will a user be able to create lists to be named and arranged as they want?
-    * A user will be able to create lists only if they are given permission by the board creator.
+* Will a board member be able to create lists to be named and arranged as they want?
+    * Yes, a member will be able to create lists on boards where they are a member.
 ### _Acceptance Criteria_
-1. If I am not a registered user, not logged in or not the creator of the board
+1. If I am not a registered user or not logged in
     * I will not be able to create new lists
-2. If I am logged in and the board owner/creator
+2. If I am logged in and the board owner/creator or member
     * I will be able to create new lists on the board
 ## View Lists
 ### **As an authorized user I want to be able to view the lists within a board where I am a member so that I can understand the work flow and see what the progress is.**
@@ -144,16 +135,16 @@
 2. If I am logged in and the board owner/creator or a member
     * I will be able to view lists on the board
 ## Edit and Delete Lists
-### **As an authorized user and creator of a board, I want to be able to edit or delete lists on a board that I created.**
+### **As an authorized user and creator of a board or a member, I want to be able to edit or delete lists on a board that I created.**
 ### _Questions_
 * Will a creator of a board be able to edit or delete lists on a board they created?
     * Yes, a creator of a board will be able to edit or delete lists on a board they created.
 * Will any member be able to delete a list?
-   * No, only the owner can delete a board.
+   * Yes, any member will be able to delete a list.
 ### _Acceptance Criteria_
 1. If I am not registered, logged-in and the board creator/owner
     * I will not be able to edit or delete lists
-2. If I am logged-in and the board creator/owner
+2. If I am logged-in and the board creator/owner or a member
     * When I edit a list
     * My edits will be visible when saved
     * When I delete a list
@@ -178,22 +169,21 @@
 * Will a logged in user be able to create a card on a board/list where they are a member?
    * Yes, logged in users can create cards on a board/list where they are a member.
 ### _Acceptance Criteria_
-1. If I am not registered, logged-in and the board creator/owner or a member
+1. If I am not registered or not logged-in and the board creator/owner or a member
     * I will not be able to edit or delete lists
 2. If I am logged-in and the board creator/owner or a member of the board
     * When I create a card
-    * I will be the card owner/creator and have full permissions on the card
     * The card and its content will be visible on the board to me and all members
-3. If I am logged-in and added to the card by the owner
+3. If I am logged-in and a member of the board
     * I will be able to add, modify or delete content on the board
-    * I will not be able to delete the card
+    * I will be able to delete the card
 ## Edit and Delete Card
 ### **As a user, I should be able to edit or delete a card so it is removed from a board/list and no longer shows up for any users.**
 ### _Questions_
 * Will a logged in user be able to update a card on a board where they are a member?
-   * Only if the user is the board owner or has the appropriate permissions.
+   * Yes, a logged in user who is a member of the board will be able to update a card
 ### _Acceptance Criteria_
-1. As a logged-in user and the creator/owner of the card
+1. As a logged-in user and member of the board
     * When I update or delete a card
     * The changes will be reflected or if deleted, the card and its content will be removed
 # Comments
