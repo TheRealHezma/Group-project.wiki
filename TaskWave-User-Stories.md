@@ -193,14 +193,14 @@
 * Will users be able to see/read all comments within a board.
    * Yes, if the user is a member of the board and logged in, they will be able to see all comments.
 ## Create a Comment
-**As a user, I want to be able to create comments on a card if logged-in. **
+**As a user, I want to be able to create comments on a card if logged-in.**
 * Will users be able to create comments?
    * Yes, users will be able to create comments on a board where they are a member.
 ### _Acceptance Criteria_
 1. As a logged-in user and the creator/owner or member of the board
     * I will be able to create comments in any card on the board
 ## Edit and Delete Comments
-### **As a user, I want to be able to update or delete a comment. **
+### **As a user, I want to be able to update or delete a comment.**
 ### _Questions_
 * Will a user be able to edit or delete a comment?
    * Yes, if the user is the owner of a comment, they will be able to edit or delete it.
