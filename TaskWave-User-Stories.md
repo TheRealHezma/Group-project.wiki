@@ -171,6 +171,7 @@
 ### _Acceptance Criteria_
 1. As a logged-in user and a member or creator/owner of a board
      * I will be able to view all cards on a board
+     * I will be able to click on a card and see the expanded view/content of the board including comments
 ## Create a Card
 ### **As a user, I want to be able to create a card on an associated board/list. After creating card, I should be redirect to board page so I can see all of the cards associated to the board/list. **
 ### _Questions_
@@ -182,15 +183,19 @@
 2. If I am logged-in and the board creator/owner or a member of the board
     * When I create a card
     * I will be the card owner/creator and have full permissions on the card
+    * The card and its content will be visible on the board to me and all members
+3. If I am logged-in and added to the card by the owner
+    * I will be able to add, modify or delete content on the board
+    * I will not be able to delete the card
 ## Edit and Delete Card
 ### **As a user, I should be able to edit or delete a card so it is removed from a board/list and no longer shows up for any users.**
 ### _Questions_
 * Will a logged in user be able to update a card on a board where they are a member?
    * Only if the user is the board owner or has the appropriate permissions.
 ### _Acceptance Criteria_
-
-
-
+1. As a logged-in user and the creator/owner of the card
+    * When I update or delete a card
+    * The changes will be reflected or if deleted, the card and its content will be removed
 # Comments
 ## View Comments
 ### **As a user, I want to be able to view all comments on a card.**
@@ -202,14 +207,17 @@
 * Will users be able to create comments?
    * Yes, users will be able to create comments on a board where they are a member.
 ### _Acceptance Criteria_
-
+1. As a logged-in user and the creator/owner or member of the board
+    * I will be able to create comments in any card on the board
 ## Edit and Delete Comments
 ### **As a user, I want to be able to update or delete a comment. **
 ### _Questions_
 * Will a user be able to edit or delete a comment?
    * Yes, if the user is the owner of a comment, they will be able to edit or delete it.
 ### _Acceptance Criteria_
-
+1. As a logged-in user and the creator/owner of the comment
+    * When I edit or delete the comment
+    * My changes will be visible or if deleted, the comment will be removed
 # Card Tasks
 ## View Tasks
 ### **As a user, I want to be able to view all tasks on a card.**
@@ -222,10 +230,17 @@
 * Will a user be able to create tasks on a card?
    * Yes, if the user is the board owner, card owner or assigned to the card they can create tasks on a card.
 ### _Acceptance Criteria_
-
+1. As a logged-in user and board creator/owner or card member
+    * When I create new tasks on a card
+    * The task will be added and visible in the task list
 ## Edit and Delete Tasks
 ### **As a user, I want to be able to update or delete a task.**
 ### _Questions_
 * Will a user be able to edit or delete tasks on a card?
     * Yes, a user will be able to edit or delete tasks on a card if they are the board owner or card owner.
 ### _Acceptance Criteria_
+1. As a logged-in user and board creator/owner or member of the card
+    * When I edit or delete tasks
+    * My changes will be visible or if deleted, the task will be removed
+
+
