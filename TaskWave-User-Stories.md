@@ -5,10 +5,8 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 ### _Questions_
 * How will an unregistered and unauthorized user be able to become an authorized user?
       * An unregistered and unauthorized user will be able to sign up for the website via a sign-up form modal.
-
 * What information will the user provide to sign up?
      * The user will provide an email address, first name, last name, and preferred password on a clearly laid-out form.
-
 * What happens if the user provides invalid data?
      * If the user provides invalid data, the form will display error messages for each invalid field and repopulate with the valid data. This allows the user to easily correct the errors and continue the signup process.
 # Login
