@@ -113,7 +113,7 @@
     * I will be able to view any board that I created or that I am a member of in addition to its content
 # Lists
 ## Create a List
-### **As an authorized user and creator of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.**
+### **As an authorized user and creator or member of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.**
 ### _Questions_
 * Will a board creator be able to create lists to be named and arranged as they want?
     * Yes, a board creator will be able to create lists within a board they created as well as name and organize them as they want.
@@ -164,7 +164,7 @@
      * I will be able to view all cards on a board
      * I will be able to click on a card and see the expanded view/content of the board including comments
 ## Create a Card
-### **As a user, I want to be able to create a card on an associated board/list. After creating card, I should be redirect to board page so I can see all of the cards associated to the board/list. **
+### **As a user, I want to be able to create a card on an associated board/list. After creating card, I should be redirect to board page so I can see all of the cards associated to the board/list.**
 ### _Questions_
 * Will a logged in user be able to create a card on a board/list where they are a member?
    * Yes, logged in users can create cards on a board/list where they are a member.
