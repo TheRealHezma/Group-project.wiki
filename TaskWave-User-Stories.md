@@ -1,7 +1,7 @@
 TaskWave is an easy to use and feature-rich kanban board style system. It allows teams to collaborate and track tasks, projects and progress all in one place.
 
 # Signup
-**As an unauthorized user, I want to be able to signup to use the app via a modal that allows me to create a username and password to login**
+### **As an unauthorized user, I want to be able to signup to use the app via a modal that allows me to create a username and password to login**
 ### _Questions_
 * How will an unregistered and unauthorized user be able to become an authorized user?
       * An unregistered and unauthorized user will be able to sign up for the website via a sign-up form modal.
