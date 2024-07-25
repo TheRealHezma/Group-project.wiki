@@ -42,10 +42,12 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
     * The Demo user will have access to a Demo “/users/demo” profile page.
 * Will the user be able to view other boards?
    * No, the Demo user will not be able to view other boards.
+* Will the user be able to create lists?
+    * Yes, demo user will be able to create cards on the demo boards.
 * Will the user be able to comment on boards?
     * Only on the board they created or that exist on the demo account.
-* Will the user be able to pin a Story?
-    * Since it is a Demo user, no.
+* Will the user be able to create cards?
+    * Yes, demo user will be able to create cards on the demo boards.
 
 # Boards
 ## Create Board
@@ -107,8 +109,8 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 ## Create a Card
 **As a user, I want to be able to view all cards on a board/list so that I can understand the workflow and collaborate with the team.**
 ### _Questions_
-     * Will an authorized user be able to view all cards on a board they are added to?
-         Yes, a logged in user who is added to a board will be able to view all cards on the board.
+* Will an authorized user be able to view all cards on a board they are added to?
+    * Yes, a logged in user who is added to a board will be able to view all cards on the board.
 
 * As a user, when I click on a card, i should be redirected to the info page of the specific card so I can see the comments. Ex: ‘/cards/:id’
 
