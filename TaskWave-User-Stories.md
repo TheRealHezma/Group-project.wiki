@@ -151,8 +151,15 @@
 * Will any member be able to delete a list?
    * No, only the owner can delete a board.
 ### _Acceptance Criteria_
-
-
+1. If I am not registered, logged-in and the board creator/owner
+    * I will not be able to edit or delete lists
+2. If I am logged-in and the board creator/owner
+    * When I edit a list
+    * My edits will be visible when saved
+    * When I delete a list
+    * I will be prompted to remove any cards first
+    * I will be prompted to confirm the deletion
+    * Upon confirming, the list will no longer be visible on the board
 # Cards
 ## View Card and Details
 ### **As a user, I want to be able to view all cards on a board/list so that I can understand the workflow and collaborate with the team.**
@@ -162,14 +169,19 @@
 * Will an authorized user be able to view comments and card details?
     * Yes, as a logged in user and member of the board the user will be able to click on a card and be redirected to the info modal/view of the specific card so I can see the comments and details on the card.
 ### _Acceptance Criteria_
-
-
+1. As a logged-in user and a member or creator/owner of a board
+     * I will be able to view all cards on a board
 ## Create a Card
 ### **As a user, I want to be able to create a card on an associated board/list. After creating card, I should be redirect to board page so I can see all of the cards associated to the board/list. **
 ### _Questions_
 * Will a logged in user be able to create a card on a board/list where they are a member?
    * Yes, logged in users can create cards on a board/list where they are a member.
-
+### _Acceptance Criteria_
+1. If I am not registered, logged-in and the board creator/owner or a member
+    * I will not be able to edit or delete lists
+2. If I am logged-in and the board creator/owner or a member of the board
+    * When I create a card
+    * I will be the card owner/creator and have full permissions on the card
 ## Edit and Delete Card
 ### **As a user, I should be able to edit or delete a card so it is removed from a board/list and no longer shows up for any users.**
 ### _Questions_
