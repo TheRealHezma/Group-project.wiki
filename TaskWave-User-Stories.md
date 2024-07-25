@@ -13,16 +13,23 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 ### **As an unauthenticated user, I want to be able to login to the website via a form, so that I can access my account and boards.**
 ### _Questions_
 * Will the user enter a username or an email to login?
-    * Users will log in using an email and password combination.
-
+    * Users will log in using an email or username and password combination.
 * What routes should an unauthorized user use for login?
     * Unauthorized users will use the /login route to access the login page.
-
 * Where should the user be redirected after login?
     * Upon successful login, users will be redirected to the /homepage.
-
+* What happens if the user doesn't exist yet?
+    * Display the message Invalid Login please try again or signup if you haven't registered.
 * What happens if the User enters the wrong password?
     * If a user enters an incorrect password, the system will indicate that the validation failed and repopulate the form with the previously entered valid entries.
+* Should this story include allowing a user to reset their password?
+    * Not yet -- maybe in a future story.
+### _Acceptance Criteria_
+1. If I am a user not signed up
+    * I will only have visibility of the homepage
+    * I will see a prompt to signup or login and a button with a demo account
+2. If I am a user who is signed up
+     * I will be able to login from the homepage
 # Demo User
 ### **As a first-time user who just wants to try out TaskWave, I want to be able to login as a demo user with a single button click on the login and signup form, so that I can explore the site features without having to signup.**
 ### _Questions_
@@ -55,6 +62,17 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 * Will a user be able to view any board they created?
     * Yes, a user, when logged in, will be able to view any boards they have created.
 ### _Acceptance Criteria_
+1. If I am a user that is signed-in
+    * When I am at the "users/username" route
+    * I should see either:
+         * A header, background and a "Create Your First Board" button if I have zero boards
+         * A list of boards I have created and/or are a member of
+2. When I click "Create Your First Board"
+    * I will be shown a form to create a board
+    * When I create and save the board it will be visible in my profile page
+    * When I click on the board it will open and display on the page
+3. When I refresh the page
+     * Then I should still be logged in
 ## Update/Delete Board
 **As a board owner, I want to be able to edit and delete a board I created.**
 ### _Questions_
@@ -63,6 +81,13 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 * Will a board owner be able to delete a board they created?
      * Yes a board owner can delete a board they created.
 ### _Acceptance Criteria_
+1. Given that I am a logged-in user
+    * When I update a board I will be shown a form to make changes and save
+    * When I save it, my changes will be visible
+    * When I delete a board
+    * I will be prompted a second time before deletion
+    * After I click confirm
+    * The board and all of its content will be deleted
 ## Add members to board and grant permissions
 ### **As an authorized user and creator of a board, I want to be able to add team members so that they can access the board.**
 ### _Questions_
@@ -71,11 +96,16 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 * Will a board owner be able to add team members that haven't signed up yet to their board as collaborators?
     * No, a board owner will not be able to add team members unless they have signed up for an account first.
 ### _Acceptance Criteria_
+1. As a logged-in user
+    * When I add a member to my board by registered username
+    * The user will be listed as a member and they will have access to the board and its content
 ### **As an authorized user and creator of a board, I want to be able to control the permissions of other team members so that I can delegate some of my authority.**
 ### _Questions_
 * Will a board creator be able to grant and revoke permissions of other team members of a board?
     * Yes, a board creator will be able to grant and revoke permissions.
 ### _Acceptance Criteria_
+1. As a logged-in user
+    * When the board owner/creator assigns members to cards, they will have editing permissions on that card
 ## User Access to Boards
 ### **As an authorized user and member of a board, I want to be able to access and view the board so that I can be in the loop on task assignments and progress.**
 ### _Questions_
@@ -84,6 +114,12 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 * Will an authorized user be able to edit or delete a board?
     * No, only the board creator can edit or delete a board.
 ### _Acceptance Criteria_
+1. If I am a user who is not signed up
+    * I will not be able to view any boards
+2. If I am a user that is not a member of a board or the creator of a board
+    * I will not be able to view the board
+3. If I am a logged-in user
+    * I will be able to view any board that I created or that I am a member of
 # Lists
 ## Create a List
 ### **As an authorized user and creator of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.**
@@ -93,11 +129,20 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 * Will a user be able to create lists to be named and arranged as they want?
     * A user will be able to create lists only if they are given permission by the board creator.
 ### _Acceptance Criteria_
+1. If I am not a registered user, not logged in or not the creator of the board
+    * I will not be able to create new lists
+2. If I am logged in and the board owner/creator
+    * I will be able to create new lists on the board
 ## View Lists
 ### **As an authorized user I want to be able to view the lists within a board where I am a member so that I can understand the work flow and see what the progress is.**
 ### _Questions_
 * Will an authorized user be able to view the lists within a board that they are a member of?
     * Yes, an authorized user can see the lists on any board that they have been added to.
+### _Acceptance Criteria_
+1. If I am not a registered user, not logged in or not a member of the board
+    * I will not be able to view lists
+2. If I am logged in and the board owner/creator or a member
+    * I will be able to view lists on the board
 ## Edit and Delete Lists
 ### **As an authorized user and creator of a board, I want to be able to edit or delete lists on a board that I created.**
 ### _Questions_
@@ -106,6 +151,8 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 * Will any member be able to delete a list?
    * No, only the owner can delete a board.
 ### _Acceptance Criteria_
+
+
 # Cards
 ## View Card and Details
 ### **As a user, I want to be able to view all cards on a board/list so that I can understand the workflow and collaborate with the team.**
@@ -115,6 +162,8 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 * Will an authorized user be able to view comments and card details?
     * Yes, as a logged in user and member of the board the user will be able to click on a card and be redirected to the info modal/view of the specific card so I can see the comments and details on the card.
 ### _Acceptance Criteria_
+
+
 ## Create a Card
 ### **As a user, I want to be able to create a card on an associated board/list. After creating card, I should be redirect to board page so I can see all of the cards associated to the board/list. **
 ### _Questions_
@@ -126,7 +175,6 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 ### _Questions_
 * Will a logged in user be able to update a card on a board where they are a member?
    * Only if the user is the board owner or has the appropriate permissions.
-
 ### _Acceptance Criteria_
 
 
@@ -142,12 +190,14 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 * Will users be able to create comments?
    * Yes, users will be able to create comments on a board where they are a member.
 ### _Acceptance Criteria_
+
 ## Edit and Delete Comments
 ### **As a user, I want to be able to update or delete a comment. **
 ### _Questions_
 * Will a user be able to edit or delete a comment?
    * Yes, if the user is the owner of a comment, they will be able to edit or delete it.
 ### _Acceptance Criteria_
+
 # Card Tasks
 ## View Tasks
 ### **As a user, I want to be able to view all tasks on a card.**
@@ -160,6 +210,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 * Will a user be able to create tasks on a card?
    * Yes, if the user is the board owner, card owner or assigned to the card they can create tasks on a card.
 ### _Acceptance Criteria_
+
 ## Edit and Delete Tasks
 ### **As a user, I want to be able to update or delete a task.**
 ### _Questions_
