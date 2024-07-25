@@ -12,7 +12,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 * What happens if the user provides invalid data?
      * If the user provides invalid data, the form will display error messages for each invalid field and repopulate with the valid data. This allows the user to easily correct the errors and continue the signup process.
 # Login
-**As an unauthenticated user, I want to be able to login to the website via a form, so that I can access my account and boards.**
+### **As an unauthenticated user, I want to be able to login to the website via a form, so that I can access my account and boards.**
 ### _Questions_
 * Will the user enter a username or an email to login?
     * Users will log in using an email and password combination.
@@ -26,7 +26,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 * What happens if the User enters the wrong password?
     * If a user enters an incorrect password, the system will indicate that the validation failed and repopulate the form with the previously entered valid entries.
 # Demo User
-**As a first-time user who just wants to try out TaskWave, I want to be able to login as a demo user with a single button click on the login and signup form, so that I can explore the site features without having to signup.**
+### **As a first-time user who just wants to try out TaskWave, I want to be able to login as a demo user with a single button click on the login and signup form, so that I can explore the site features without having to signup.**
 ### _Questions_
 * Will the user be able to create a board?
     * Yes, in order to demonstrate the features this is necessary.
@@ -50,7 +50,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 
 # Boards
 ## Create Board
-**As an authorized user, I want to be able to create a new board so that I can organize my project or workflow.**
+### **As an authorized user, I want to be able to create a new board so that I can organize my project or workflow.**
 ### _Questions_
 * Will a user be able to create a new board?
      * Yes, any authorized user can create a new board.
@@ -66,20 +66,20 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
      * Yes a board owner can delete a board they created.
 ### _Acceptance Criteria_
 ## Add members to board and grant permissions
-**As an authorized user and creator of a board, I want to be able to add team members so that they can access the board.**
+### **As an authorized user and creator of a board, I want to be able to add team members so that they can access the board.**
 ### _Questions_
 * Will a user be able to add team members that are signed up to their board as collaborators?
     * Yes, a board owner will be able to add team members to their board using the username of signed up users.
 * Will a board owner be able to add team members that haven't signed up yet to their board as collaborators?
     * No, a board owner will not be able to add team members unless they have signed up for an account first.
 ### _Acceptance Criteria_
-**As an authorized user and creator of a board, I want to be able to control the permissions of other team members so that I can delegate some of my authority.**
+### **As an authorized user and creator of a board, I want to be able to control the permissions of other team members so that I can delegate some of my authority.**
 ### _Questions_
 * Will a board creator be able to grant and revoke permissions of other team members of a board?
     * Yes, a board creator will be able to grant and revoke permissions.
 ### _Acceptance Criteria_
 ## User Access to Boards
-**As an authorized user and member of a board, I want to be able to access and view the board so that I can be in the loop on task assignments and progress.**
+### **As an authorized user and member of a board, I want to be able to access and view the board so that I can be in the loop on task assignments and progress.**
 ### _Questions_
 * Will an authorized user be able to access and view a board and its content when logged in?
     * Yes, an authorized user who is given access by the board owner will be able to access and view a board and its content when logged in.
@@ -88,7 +88,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 ### _Acceptance Criteria_
 # Lists
 ## Create a List
-**As an authorized user and creator of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.**
+### **As an authorized user and creator of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.**
 ### _Questions_
 * Will a board creator be able to create lists to be named and arranged as they want?
     * Yes, a board creator will be able to create lists within a board they created as well as name and organize them as they want.
@@ -96,12 +96,12 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
     * A user will be able to create lists only if they are given permission by the board creator.
 ### _Acceptance Criteria_
 ## View Lists
-**As an authorized user I want to be able to view the lists within a board where I am a member so that I can understand the work flow and see what the progress is.**
+### **As an authorized user I want to be able to view the lists within a board where I am a member so that I can understand the work flow and see what the progress is.**
 ### _Questions_
 * Will an authorized user be able to view the lists within a board that they are a member of?
     * Yes, an authorized user can see the lists on any board that they have been added to.
 ## Edit and Delete Lists
-**As an authorized user and creator of a board, I want to be able to edit or delete lists on a board that I created.**
+### **As an authorized user and creator of a board, I want to be able to edit or delete lists on a board that I created.**
 ### _Questions_
 * Will a creator of a board be able to edit or delete lists on a board they created?
     * Yes, a creator of a board will be able to edit or delete lists on a board they created.
@@ -110,7 +110,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 ### _Acceptance Criteria_
 # Cards
 ## View Card and Details
-**As a user, I want to be able to view all cards on a board/list so that I can understand the workflow and collaborate with the team.**
+### **As a user, I want to be able to view all cards on a board/list so that I can understand the workflow and collaborate with the team.**
 ### _Questions_
 * Will an authorized user be able to view all cards on a board they are added to?
     * Yes, a logged in user who is added to a board will be able to view all cards on the board.
@@ -118,13 +118,13 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
     * Yes, as a logged in user and member of the board the user will be able to click on a card and be redirected to the info modal/view of the specific card so I can see the comments and details on the card.
 ### _Acceptance Criteria_
 ## Create a Card
-**As a user, I want to be able to create a card on an associated board/list. After creating card, I should be redirect to board page so I can see all of the cards associated to the board/list. **
+### **As a user, I want to be able to create a card on an associated board/list. After creating card, I should be redirect to board page so I can see all of the cards associated to the board/list. **
 ### _Questions_
 * Will a logged in user be able to create a card on a board/list where they are a member?
    * Yes, logged in users can create cards on a board/list where they are a member.
 
 ## Edit and Delete Card
-**As a user, I should be able to edit or delete a card so it is removed from a board/list and no longer shows up for any users.**
+### **As a user, I should be able to edit or delete a card so it is removed from a board/list and no longer shows up for any users.**
 ### _Questions_
 * Will a logged in user be able to update a card on a board where they are a member?
    * Only if the user is the board owner, the card was created by the user or if the user has been assigned to a card by the board owner.
@@ -135,7 +135,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 
 # Comments
 ## View Comments
-**As a user, I want to be able to view all comments on a card.**
+### **As a user, I want to be able to view all comments on a card.**
 ### _Questions_
 * Will users be able to see/read all comments within a board.
    * Yes, if the user is a member of the board and logged in, they will be able to see all comments.
@@ -145,25 +145,25 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
    * Yes, users will be able to create comments on a board where they are a member.
 ### _Acceptance Criteria_
 ## Edit and Delete Comments
-**As a user, I want to be able to update or delete a comment. **
+### **As a user, I want to be able to update or delete a comment. **
 ### _Questions_
 * Will a user be able to edit or delete a comment?
    * Yes, if the user is the owner of a comment, they will be able to edit or delete it.
 ### _Acceptance Criteria_
 # Card Tasks
 ## View Tasks
-**As a user, I want to be able to view all tasks on a card.**
+### **As a user, I want to be able to view all tasks on a card.**
 ### _Questions_
 * Will a user be able to view all tasks on a card?
    * Yes, a user can view all tasks.
 ## Create a Task
-**As a user, I want to be able to create tasks on a card.**
+### **As a user, I want to be able to create tasks on a card.**
 ### _Questions_
 * Will a user be able to create tasks on a card?
    * Yes, if the user is the board owner, card owner or assigned to the card they can create tasks on a card.
 ### _Acceptance Criteria_
 ## Edit and Delete Tasks
-**As a user, I want to be able to update or delete a task.**
+### **As a user, I want to be able to update or delete a task.**
 ### _Questions_
 * Will a user be able to edit or delete tasks on a card?
     * Yes, a user will be able to edit or delete tasks on a card if they are the board owner or card owner.
