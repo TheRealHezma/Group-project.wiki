@@ -12,8 +12,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 * What happens if the user provides invalid data?
      * If the user provides invalid data, the form will display error messages for each invalid field and repopulate with the valid data. This allows the user to easily correct the errors and continue the signup process.
 # Login
-**As an unauthenticated user, I want to be able to login to the website via a form, so that I can access my account and boards.
-**
+**As an unauthenticated user, I want to be able to login to the website via a form, so that I can access my account and boards.**
 ### _Questions_
 * Will the user enter a username or an email to login?
     * Users will log in using an email and password combination.
@@ -57,6 +56,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
      * Yes, any authorized user can create a new board.
 * Will a user be able to view any board they created?
     * Yes, a user, when logged in, will be able to view any boards they have created.
+### _Acceptance Criteria_
 ## Update/Delete Board
 **As a board owner, I want to be able to edit and delete a board I created.**
 ### _Questions_
@@ -64,7 +64,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
     * Yes a board owner can edit a board they created.
 * Will a board owner be able to delete a board they created?
      * Yes a board owner can delete a board they created.
-
+### _Acceptance Criteria_
 ## Add members to board and grant permissions
 **As an authorized user and creator of a board, I want to be able to add team members so that they can access the board.**
 ### _Questions_
@@ -72,12 +72,12 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
     * Yes, a board owner will be able to add team members to their board using the username of signed up users.
 * Will a board owner be able to add team members that haven't signed up yet to their board as collaborators?
     * No, a board owner will not be able to add team members unless they have signed up for an account first.
-
+### _Acceptance Criteria_
 **As an authorized user and creator of a board, I want to be able to control the permissions of other team members so that I can delegate some of my authority.**
 ### _Questions_
 * Will a board creator be able to grant and revoke permissions of other team members of a board?
     * Yes, a board creator will be able to grant and revoke permissions.
-
+### _Acceptance Criteria_
 ## User Access to Boards
 **As an authorized user and member of a board, I want to be able to access and view the board so that I can be in the loop on task assignments and progress.**
 ### _Questions_
@@ -85,7 +85,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
     * Yes, an authorized user who is given access by the board owner will be able to access and view a board and its content when logged in.
 * Will an authorized user be able to edit or delete a board?
     * No, only the board creator can edit or delete a board.
-
+### _Acceptance Criteria_
 # Lists
 ## Create a List
 **As an authorized user and creator of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.**
@@ -94,6 +94,7 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
     * Yes, a board creator will be able to create lists within a board they created as well as name and organize them as they want.
 * Will a user be able to create lists to be named and arranged as they want?
     * A user will be able to create lists only if they are given permission by the board creator.
+### _Acceptance Criteria_
 ## View Lists
 **As an authorized user I want to be able to view the lists within a board where I am a member so that I can understand the work flow and see what the progress is.**
 ### _Questions_
@@ -104,28 +105,25 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 ### _Questions_
 * Will a creator of a board be able to edit or delete lists on a board they created?
     * Yes, a creator of a board will be able to edit or delete lists on a board they created.
-
+### _Acceptance Criteria_
 # Cards
-## Create a Card
+## View Card and Details
 **As a user, I want to be able to view all cards on a board/list so that I can understand the workflow and collaborate with the team.**
 ### _Questions_
 * Will an authorized user be able to view all cards on a board they are added to?
     * Yes, a logged in user who is added to a board will be able to view all cards on the board.
-
-* As a user, when I click on a card, i should be redirected to the info page of the specific card so I can see the comments. Ex: ‘/cards/:id’
-
+* Will an authorized user be able to view comments and card details?
+    * Yes, as a logged in user and member of the board the user will be able to click on a card and be redirected to the info modal/view of the specific card so I can see the comments and details on the card.
+### _Acceptance Criteria_
+## Create a Card
+### _Questions_
 * As a user, I want to be able to create a card on an associated board/list. After creating card, I should be redirect to board page so I can see all of the cards associated to the board/list. 
-
+## Edit and Delete Card
+### _Questions_
 * As a user, I should be able to update a card and the changes are shown to all other users. After updating, I should be redirected to the specific card page. 
 
 * As a user, I should be able to delete a card so it is removed from a board/list and no longer shows up for any users.
-
-(Optional extra)
-* As a user and the owner of a board, I should be able to assign cards to another user to complete
-
-* As a user, I should be able to mark cards of most importance with “!”.
-Possibly change border color to red/yellow. 
-
+### _Acceptance Criteria_
 
 
 
@@ -139,6 +137,3 @@ Comments (must be logged in)
 * As a user, I want to be able to update a comment if I’m the owner of a comment. 
 
 * As a user, I want to be able to delete comments from a card if I’m the owner. 
-
-(optional) 
-* As a user, I want to be able to  up/down vote comments as to bring more attention to it. 
