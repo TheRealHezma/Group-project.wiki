@@ -100,11 +100,13 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 ### _Questions_
 * Will an authorized user be able to view the lists within a board that they are a member of?
     * Yes, an authorized user can see the lists on any board that they have been added to.
-## Edit and Delete cards
+## Edit and Delete Lists
 **As an authorized user and creator of a board, I want to be able to edit or delete lists on a board that I created.**
 ### _Questions_
 * Will a creator of a board be able to edit or delete lists on a board they created?
     * Yes, a creator of a board will be able to edit or delete lists on a board they created.
+* Will any member be able to delete a board?
+   * No, only the owner can delete a board.
 ### _Acceptance Criteria_
 # Cards
 ## View Card and Details
@@ -131,12 +133,35 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 
 
 
-## Comments
+# Comments
+## View Comments
+**As a user, I want to be able to view all comments on a card.**
+### _Questions_
+* Will users be able to see/read all comments within a board.
+   * Yes, if the user is a member of the board and logged in, they will be able to see all comments.
+## Create a Comment
+**As a user, I want to be able to create comments on a card if logged-in. **
+* Will users be able to create comments?
+   * Yes, users will be able to create comments on a board where they are a member.
+## Edit and Delete Comments
+**As a user, I want to be able to update or delete a comment. **
+### _Questions_
+* Will a user be able to edit or delete a comment?
+   * Yes, if the user is the owner of a comment, they will be able to edit or delete it.
 
-* As a user, I want to be able to view all comments on a card.
-
-* As a user, I want to be able to create comments on a card if logged-in. 
-
-* As a user, I want to be able to update a comment if I’m the owner of a comment. 
-
-* As a user, I want to be able to delete comments from a card if I’m the owner. 
+# Card Tasks
+## View Tasks
+**As a user, I want to be able to view all tasks on a card.**
+### _Questions_
+* Will a user be able to view all tasks on a card?
+   * Yes, a user can view all tasks.
+## Create a Tasks
+**As a user, I want to be able to create tasks on a card.**
+### _Questions_
+* Will a user be able to create tasks on a card?
+   * Yes, if the user is the board owner, card owner or assigned to the card they can create tasks on a card.
+## Edit and Delete Tasks
+**As a user, I want to be able to update or delete a task.**
+### _Questions_
+* Will a user be able to edit or delete tasks on a card?
+    * Yes, a user will be able to edit or delete tasks on a card if they are the board owner or card owner.
