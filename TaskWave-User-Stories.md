@@ -143,25 +143,28 @@ TaskWave is an easy to use and feature-rich kanban board style system. It allows
 **As a user, I want to be able to create comments on a card if logged-in. **
 * Will users be able to create comments?
    * Yes, users will be able to create comments on a board where they are a member.
+### _Acceptance Criteria_
 ## Edit and Delete Comments
 **As a user, I want to be able to update or delete a comment. **
 ### _Questions_
 * Will a user be able to edit or delete a comment?
    * Yes, if the user is the owner of a comment, they will be able to edit or delete it.
-
+### _Acceptance Criteria_
 # Card Tasks
 ## View Tasks
 **As a user, I want to be able to view all tasks on a card.**
 ### _Questions_
 * Will a user be able to view all tasks on a card?
    * Yes, a user can view all tasks.
-## Create a Tasks
+## Create a Task
 **As a user, I want to be able to create tasks on a card.**
 ### _Questions_
 * Will a user be able to create tasks on a card?
    * Yes, if the user is the board owner, card owner or assigned to the card they can create tasks on a card.
+### _Acceptance Criteria_
 ## Edit and Delete Tasks
 **As a user, I want to be able to update or delete a task.**
 ### _Questions_
 * Will a user be able to edit or delete tasks on a card?
     * Yes, a user will be able to edit or delete tasks on a card if they are the board owner or card owner.
+### _Acceptance Criteria_
