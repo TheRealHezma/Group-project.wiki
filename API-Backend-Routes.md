@@ -159,21 +159,22 @@ Body:
 }
 
 
-Boards
+# Boards
 
-Get all Boards owned by the Current User
+## Get all Boards owned by the Current User
 
-Return all the boards owned by the current user
-Require Authentication: true 
-Request 
-Method: GET 
-URL: /api/boards/current
-Body: none
-Successful Response 
-Status Code: 200 
-Headers: 
-Content-Type: application/json
-Body: 
+### Return all the boards owned by the current user
+* Require Authentication: true 
+   * Request 
+       * Method: GET 
+       * URL: /api/boards/current
+       * Body: none
+    * Successful Response 
+        * Status Code: 200 
+    * Headers: 
+        * Content-Type: application/json
+    * Body: 
+```js
 {
 “Boards”: [
 {
@@ -186,27 +187,32 @@ Body:
 }
 ]
 }
+```
 
+## Create a Board
 
-Create a Board
-
-Creates and returns a new board
-Require Authentication: true
-Request: POST 
-URL: /api/boards
-Headers: 
-Content-Type: application/json
-Body: {
+### Creates and returns a new board
+* Require Authentication: true
+     * Request: POST 
+        * URL: /api/boards
+     * Headers: 
+       * Content-Type: application/json
+     * Body: 
+```js
+{
 “owner_id”: 1,
 “name”: “new board”, 
 “description”: “a new description”
 }
+```
 
-Successful Response
-Status Code: 201
-Headers: 
-Content-Type: application/json
-Body: {
+* Successful Response
+    * Status Code: 201
+    * Headers: 
+       * Content-Type: application/json
+    * Body: 
+```js
+{
 “id”: 1,
 	“owner_id”: 1,
 “name”: “new board”, 
@@ -214,65 +220,75 @@ Body: {
 “created_at”: “YYYY-MM-DD”
 “updated_at”:  “YYYY-MM-DD”
 }
+```
 
-Error Response
-Status Code: 400 
-Headers:
-Content-Type: application/json
-Body: {
+* Error Response
+    * Status Code: 400 
+* Headers:
+    * Content-Type: application/json
+* Body: 
+```js
+{
 “message”: “Bad Request”,
 “errors”: {
 “Name”: “Name is required”
 	}
 }
-
-Edit a Board
-Update and returns an existing board
-Require Authentication: true 
-Require Proper authorization: Board must belong to the user 
-Request
-Method: PUT 
-URL: /api/boards/<int:id>
-Headers: 
-Content-Type: application/json
-Body: 
+```
+## Edit a Board
+### Update and returns an existing board
+* Require Authentication: true 
+* Require Proper authorization: Board must belong to the user 
+    * Request
+        * Method: PUT 
+        * URL: /api/boards/<int:id>
+    * Headers: 
+        * Content-Type: application/json
+    * Body: 
+```js
 {
 “name”: “updated name”,
 “description”: “updated description”
 }
-
-Successful Response
-Status Code: 200
-Headers: 
-Content-Type: application/json
-Body: {
+```
+* Successful Response
+    * Status Code: 200
+      * Headers: 
+          * Content-Type: application/json
+    * Body: 
+```js
+{
 	“id”: 1,
 	“owner_id”: 1,
 “name”: “updated name”, 
 “description”: “updated description”. 
 “created_at”: “YYYY-MM-DD”
 “updated_at”:  “YYYY-MM-DD”
-	}
-
-Error Response: Body validation errors
-Status Code: 400 
-Headers:
-Content-Type: application/json
-Body: {
+}
+```
+* Error Response: Body validation errors
+    * Status Code: 400 
+    * Headers:
+       * Content-Type: application/json
+    * Body: 
+```js
+{
 “message”: “Bad Request”,
 “errors”: {
 “Name”: “Name is required”
 	}
 }
-
-Error Response: Couldn’t find board with the specific id
-Status Code: 404
-Headers:
-Content-Type: application/json
-Body: {
+```
+* Error Response: Couldn’t find board with the specific id
+    * Status Code: 404
+    * Headers:
+       * Content-Type: application/json
+    * Body: 
+```js
+{
 “message”: “Board couldn’t be found” 
 }
-
+```
 
 Delete a Board
 Deletes an existing board
