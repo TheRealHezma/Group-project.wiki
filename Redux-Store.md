@@ -1,3 +1,4 @@
+```json
 {
     boards : {
         byId : {
@@ -155,3 +156,4 @@
         allIds : ["user1", "user2", "user3"]
     }
 }
+```
