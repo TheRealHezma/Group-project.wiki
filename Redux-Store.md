@@ -1,4 +1,4 @@
-```json
+```js
 {
     boards : {
         byId : {
