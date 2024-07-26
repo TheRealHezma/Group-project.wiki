@@ -6,12 +6,13 @@ User Authentication/Authorization
 All endpoints that require authentication 
 
 All endpoints that require a current user to be logged in. 
-```js
+
 Request : endpoints that require authentication 
 Error Response: require authentication 
 Status Code: 401 
 Headers: 
 Content-Type: application/json
+```js
 Body: 
 	{
 	“message”: “Unauthorized”
