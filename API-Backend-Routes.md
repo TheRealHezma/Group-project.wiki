@@ -12,8 +12,9 @@ User Authentication/Authorization
     * Status Code: 401 
     * Headers: 
        * Content-Type: application/json
+    * Body:
 ```js
-Body: 
+ 
 	{
 	“message”: “Unauthorized”
 	}
@@ -26,8 +27,8 @@ Body:
    * Status Code: 403 
    * Headers: 
        * Content-Type: application/json
+   * Body: 
 ```js
-Body: 
 	{
 	“message”: “Forbidden”
 	}
@@ -41,8 +42,8 @@ Body:
    * URL: /api/auth/login
    * Headers: 
        * Content-Type: application/json
+   * Body:
 ```js
-Body: 
 	{
 	“email”: “[john.smith@gmail.com](mailto:john.smith@gmail.com)”,
 	“password”: “secret”
@@ -52,8 +53,8 @@ Body:
 * Status Code: 200
    * Headers: 
    * Content-Type: application/json
+   * Body: 
 ```js
-Body: 
 	{
 	“user”: {
 		“id”: 1,
@@ -61,22 +62,22 @@ Body:
 		“username”: “JSmith24”
 }
 ```
-Error Response: Invalid Credentials 
-Status Code: 401 
-Headers: 
-Content-Type: application/json
+* Error Response: Invalid Credentials 
+* Status Code: 401 
+    * Headers: 
+       * Content-Type: application/json
+    * Body:
 ```js
-Body:
 {
 “Message”: “Invalid Credentials”
 }
 ```
-Error Response: Body validation errors
-Status Code 400 
-Headers: 
-Content-Type: application/json
+* Error Response: Body validation errors
+* Status Code 400 
+    * Headers: 
+       * Content-Type: application/json
+    * Body: 
 ```js
-Body: 
 {
 “message”: “Bad Request”
 “errors” : {
