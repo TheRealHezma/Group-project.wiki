@@ -1,4 +1,4 @@
-``{
+{
     boards : {
         byId : {
             "board1" : {
@@ -155,4 +155,3 @@
         allIds : ["user1", "user2", "user3"]
     }
 }
-``
