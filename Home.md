@@ -7,7 +7,7 @@
 
 # [[Features List]]
 
-# [[User Stories]]
+# [[Task Wave User Stories]]
 
 # [[Database Schema]]
 
