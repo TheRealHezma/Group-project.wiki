@@ -36,6 +36,7 @@ View: Edit a list, cancel/save
 
 URL: ‘/domain/cards/:cardId/edit’
 View: Edit a card, cancel/save
+
 URL: ‘/domain/comments/:commentId/edit
 View: Edit a comment, cancel/save
 
