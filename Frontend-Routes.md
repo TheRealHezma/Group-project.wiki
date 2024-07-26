@@ -28,6 +28,12 @@ View: Create a new list, cancel/save
 URL: ‘/domain/cards/new’
 View: Create a new card, cancel/save
 
+URL: ‘/domain/tasks/new’
+View: Create a new task, cancel/save
+
+URL: ‘/domain/comments/new’
+View: Create a new comment, cancel/save
+
 URL: ‘/domain/boards/:boardId/edit’
 View: Edit a board, cancel/save
 
