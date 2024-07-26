@@ -87,23 +87,24 @@ User Authentication/Authorization
 }
 ```
 
-Sign Up a User
+## Sign Up a User
 
-Creates a new user, logs them in as the current user and returns the current user’s information 
+### Creates a new user, logs them in as the current user and returns the current user’s information 
 
-Require Authentication: false 
-Request
-Method: POST
-URL: /api/auth/signup
-Headers: 
-Content-Type: application/json
-Body: 
+* Require Authentication: false 
+* Request
+   * Method: POST
+   * URL: /api/auth/signup
+   * Headers: 
+       * Content-Type: application/json
+   * Body: 
+```js
 {
 “username”: “Demo-User”,
 “email”: “demo@email.com”,
 “password” : “secret100!”
 }
-
+```
 Successful Response 
 Status Code: 200
 Headers: 
