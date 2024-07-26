@@ -1,5 +1,5 @@
-```js
-TaskWave Frontend Routes
+
+# TaskWave Frontend Routes
 
 URL:   ‘/’
 View: Homepage (splash page w/login and signup options)
