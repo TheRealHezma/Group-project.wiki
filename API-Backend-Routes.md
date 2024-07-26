@@ -1,4 +1,4 @@
-```js
+
 BACKEND API DOCS 
 
 User Authentication/Authorization 
@@ -6,6 +6,7 @@ User Authentication/Authorization
 All endpoints that require authentication 
 
 All endpoints that require a current user to be logged in. 
+```js
 Request : endpoints that require authentication 
 Error Response: require authentication 
 Status Code: 401 
@@ -15,7 +16,7 @@ Body:
 	{
 	“message”: “Unauthorized”
 	}
-
+```
 All endpoints that require proper authorization 
 
 All endpoints that require authentication and the current user does not have the correct role or permissions 
@@ -862,5 +863,3 @@ Body:
 {
 “message”: “Comment couldn’t be found”
 }
-
-```
