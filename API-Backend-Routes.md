@@ -1,17 +1,16 @@
 
-BACKEND API DOCS 
+# BACKEND API DOCS 
 
 User Authentication/Authorization 
 
-All endpoints that require authentication 
+## All endpoints that require authentication 
 
-All endpoints that require a current user to be logged in. 
+## All endpoints that require a current user to be logged in. 
 
-Request : endpoints that require authentication 
-Error Response: require authentication 
-Status Code: 401 
-Headers: 
-Content-Type: application/json
+* Request : endpoints that require authentication 
+* Error Response: require authentication 
+    * Status Code: 401 
+    * Headers: Content-Type: application/json
 ```js
 Body: 
 	{
