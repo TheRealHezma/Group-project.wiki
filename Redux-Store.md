@@ -77,19 +77,19 @@
                 completed : false,
             },
             "task3" : {
-                id : "task2",
+                id : "task3",
                 card_id : "card2",
                 description : ".....",
                 completed : false,
             },
             "task4" : {
-                id : "task2",
+                id : "task4",
                 card_id : "card2",
                 description : ".....",
                 completed : false,
             },
             "task5" : {
-                id : "task2",
+                id : "task5",
                 card_id : "card3",
                 description : ".....",
                 completed : false,
@@ -108,28 +108,28 @@
                 description : ".....",
             },
             "comment2" : {
-                id : "comment1",
+                id : "comment2",
                 user_id : "user2",
                 card_id : "card1",
                 content : ".....",
                 description : ".....",
             },
             "comment3" : {
-                id : "comment1",
+                id : "comment3",
                 user_id : "user2",
                 card_id : "card2",
                 content : ".....",
                 description : ".....",
             },
             "comment4" : {
-                id : "comment1",
+                id : "comment4",
                 user_id : "user2",
                 card_id : "card2",
                 content : ".....",
                 description : ".....",
             },
             "comment5" : {
-                id : "comment1",
+                id : "comment5",
                 user_id : "user2",
                 card_id : "card3",
                 content : ".....",
@@ -141,14 +141,17 @@
     users : {
         byId : {
             "user1" : {
+                id : "user1"
                 username : "user1Name",
                 email : "user@userdomain.com",
             },
             "user2" : {
+                id : "user2"
                 username : "user2Name",
                 email : "user@userdomain.com",
             },
             "user3" : {
+                id : "user3"
                 username : "user3Name",
                 email : "user@userdomain.com",
             }
