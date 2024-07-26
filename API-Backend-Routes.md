@@ -26,11 +26,12 @@ Error Response: Require proper authorization
 Status Code: 403 
 Headers: 
 Content-Type: application/json
+```js
 Body: 
 	{
 	“message”: “Forbidden”
 	}
-
+```
 
 Log In a User
 
