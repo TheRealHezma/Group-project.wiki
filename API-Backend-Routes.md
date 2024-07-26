@@ -17,14 +17,13 @@ Body:
 	“message”: “Unauthorized”
 	}
 ```
-All endpoints that require proper authorization 
+## All endpoints that require proper authorization 
 
-All endpoints that require authentication and the current user does not have the correct role or permissions 
-Request: endpoints that require proper authorization 
-Error Response: Require proper authorization 
-Status Code: 403 
-Headers: 
-Content-Type: application/json
+### All endpoints that require authentication and the current user does not have the correct role or permissions 
+* Request: endpoints that require proper authorization 
+* Error Response: Require proper authorization 
+   * Status Code: 403 
+   * Headers: Content-Type: application/json
 ```js
 Body: 
 	{
@@ -32,15 +31,13 @@ Body:
 	}
 ```
 
-Log In a User
+## Log In a User
 
-Logs in a current user with valid credentials and returns the current user’s information
-Require Authentication: false 
-Request 
-Method: POST
-URL: /api/auth/login
-Headers: 
-Content-Type: application/json
+### Logs in a current user with valid credentials and returns the current user’s information
+* Require Authentication: false 
+* Request Method: POST
+   * URL: /api/auth/login
+   * Headers: Content-Type: application/json
 ```js
 Body: 
 	{
