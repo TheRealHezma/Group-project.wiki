@@ -1,4 +1,4 @@
-```
+```js
 TaskWave Frontend Routes
 
 URL:   ‘/’
