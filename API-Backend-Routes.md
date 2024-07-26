@@ -42,16 +42,18 @@ Method: POST
 URL: /api/auth/login
 Headers: 
 Content-Type: application/json
+```js
 Body: 
 	{
 	“email”: “[john.smith@gmail.com](mailto:john.smith@gmail.com)”,
 	“password”: “secret”
 }
-
+```
 Successful Response 
 Status Code: 200
 Headers: 
 Content-Type: application/json
+```js
 Body: 
 	{
 	“user”: {
@@ -59,20 +61,22 @@ Body:
 		“email”: “[john.smith@gmail.com](mailto:john.smith@gmail.com)”
 		“username”: “JSmith24”
 }
-
+```
 Error Response: Invalid Credentials 
 Status Code: 401 
 Headers: 
 Content-Type: application/json
+```js
 Body:
 {
 “Message”: “Invalid Credentials”
 }
-
+```
 Error Response: Body validation errors
 Status Code 400 
 Headers: 
 Content-Type: application/json
+```js
 Body: 
 {
 “message”: “Bad Request”
@@ -81,7 +85,7 @@ Body:
 	“password” : “Password is required”
 	}
 }
-
+```
 
 Sign Up a User
 
