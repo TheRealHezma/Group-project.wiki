@@ -52,7 +52,7 @@ User Authentication/Authorization
 * Successful Response 
 * Status Code: 200
    * Headers: 
-   * Content-Type: application/json
+       * Content-Type: application/json
    * Body: 
 ```js
 	{
@@ -105,11 +105,12 @@ User Authentication/Authorization
 “password” : “secret100!”
 }
 ```
-Successful Response 
-Status Code: 200
-Headers: 
-Content-Type: application/json
-Body: 
+* Successful Response 
+* Status Code: 200
+    * Headers: 
+       * Content-Type: application/json
+    * Body: 
+```js
 {
 			“user” : {
 “id” : 1,
@@ -117,19 +118,20 @@ Body:
 “username” : “Demo-User”
 }
 }
-
-Error Response: User already exists with the specified email
-Status Code: 500 
-Headers: 
-Content-Type: application/json
-Body: 
+```
+* Error Response: User already exists with the specified email
+* Status Code: 500 
+    * Headers: 
+       * Content-Type: application/json
+    * Body:
+```js
 {
 “message”: “User already exists”,
 “errors”: {
 	“email”: “User with that email already exists”
 	}
 }
-
+```
 Error Response: User already exists with the specified username
 Status Code: 500
 Headers: 
