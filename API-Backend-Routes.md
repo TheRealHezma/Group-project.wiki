@@ -10,7 +10,8 @@ User Authentication/Authorization
 * Request : endpoints that require authentication 
 * Error Response: require authentication 
     * Status Code: 401 
-    * Headers: Content-Type: application/json
+    * Headers: 
+       * Content-Type: application/json
 ```js
 Body: 
 	{
@@ -23,7 +24,8 @@ Body:
 * Request: endpoints that require proper authorization 
 * Error Response: Require proper authorization 
    * Status Code: 403 
-   * Headers: Content-Type: application/json
+   * Headers: 
+       * Content-Type: application/json
 ```js
 Body: 
 	{
@@ -37,7 +39,8 @@ Body:
 * Require Authentication: false 
 * Request Method: POST
    * URL: /api/auth/login
-   * Headers: Content-Type: application/json
+   * Headers: 
+       * Content-Type: application/json
 ```js
 Body: 
 	{
@@ -45,10 +48,10 @@ Body:
 	“password”: “secret”
 }
 ```
-Successful Response 
-Status Code: 200
-Headers: 
-Content-Type: application/json
+* Successful Response 
+* Status Code: 200
+   * Headers: 
+   * Content-Type: application/json
 ```js
 Body: 
 	{
