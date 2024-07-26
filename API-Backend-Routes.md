@@ -1,4 +1,5 @@
-```BACKEND API DOCS 
+```js
+BACKEND API DOCS 
 
 User Authentication/Authorization 
 
