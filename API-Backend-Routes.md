@@ -1,4 +1,4 @@
-```
+```js
 BACKEND API DOCS 
 
 User Authentication/Authorization 
@@ -862,4 +862,5 @@ Body:
 {
 “message”: “Comment couldn’t be found”
 }
+
 ```
