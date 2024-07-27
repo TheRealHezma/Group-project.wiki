@@ -523,76 +523,86 @@ Content-Type: application/json
 Body: 
 {
 “Cards” : [
+           {
+            ‘id’: 1,
+            ‘title’: ‘first card’
+            ‘list_id’: 1,
+            ‘description’ : ‘descriptive text’
+            ‘created_at’: ‘YYYY-MM-DD’
+            ‘updated_at’: ‘YYYY-MM-DD’
+            }
+          ]
+  }
+
+
+## Create a Card
+
+### Creates and returns a new Card
+* Require Authentication: true
+    * Request: 
+        * POST 
+        * URL: /api/lists/<int:id>/cards
+    * Headers: 
+        * Content-Type: application/json
+    * Body:
+```js
 {
-‘id’: 1,
-‘title’: ‘first card’
-‘list_id’: 1,
-‘description’ : ‘descriptive text’
-‘created_at’: ‘YYYY-MM-DD’
-‘updated_at’: ‘YYYY-MM-DD’
-]
+ ‘title’: ‘first card’
+ ‘list_id’: 1,
+ ‘description’ : ‘descriptive text’
 }
-
-
-Create a Card
-
-Creates and returns a new Card
-Require Authentication: true
-Request: 
-POST 
-URL: /api/lists/<int:id>/cards
-Headers: 
-Content-Type: application/json
-Body: 
+```
+* Successful Response
+    * Status Code: 201
+    * Headers: 
+       * Content-Type: application/json
+    * Body:
+```js
 {
-‘title’: ‘first card’
-‘list_id’: 1,
-‘description’ : ‘descriptive text’
+ ‘id’: 1,
+ ‘title’: ‘first card’
+ ‘list_id’: 1,
+ ‘description’ : ‘descriptive text’
+ ‘created_at’: ‘YYYY-MM-DD’
+ ‘updated_at’: ‘YYYY-MM-DD’
 }
-
-Successful Response
-Status Code: 201
-Headers: 
-Content-Type: application/json
-Body: {
-‘id’: 1,
-‘title’: ‘first card’
-‘list_id’: 1,
-‘description’ : ‘descriptive text’
-‘created_at’: ‘YYYY-MM-DD’
-‘updated_at’: ‘YYYY-MM-DD’
+```
+* Error Response: Body validation
+    * Status Code: 400 
+    * Headers:
+       * Content-Type: application/json
+    * Body: 
+```js
+{
+ “message”: “Bad Request”,
+ “errors”: {
+            “title”: “Title is required”
+	    “description” : “Description is required”
+	   }
 }
+```
+## Edit a Card
 
-Error Response: Body validation
-Status Code: 400 
-Headers:
-Content-Type: application/json
-Body: {
-“message”: “Bad Request”,
-“errors”: {
-“title”: “Title is required”
-	“description” : “Description is required”
-	}
-}
-
-Edit a Card
-
- Edits and returns an existing Card
-Require Authentication: true
-Request: PUT
-URL: /api/cards/<int:id>
-Headers: 
-Content-Type: application/json
-Body: {
+### Edits and returns an existing Card
+* Require Authentication: true
+    * Request: PUT
+    * URL: /api/cards/<int:id>
+    * Headers: 
+       * Content-Type: application/json
+    * Body: 
+```js
+{
 ‘title’: ‘updated card’
 ‘description’: ‘updated description’ 
 }
-
-Successful Response
-Status Code: 201
-Headers: 
-Content-Type: application/json
-Body: {
+```
+* Successful Response
+    * Status Code: 201
+    * Headers: 
+       * Content-Type: application/json
+    * Body: 
+```js
+{
 “id”: 1,
 ‘list_id’: 1
 	“title”: “updated card”,
@@ -600,263 +610,290 @@ Body: {
 “created_at”: “YYYY-MM-DD”
 “updated_at”:  “YYYY-MM-DD”
 }
+```
+* Error Response: Body validation
+    * Status Code: 400 
+    * Headers:
+    * Content-Type: application/json
+* Body: 
+```js
+{
+ “message”: “Bad Request”,
+ “errors”: {
+            ‘title’ : “Title is required”
+            ‘description’ : ‘Description is required’	
+            }
+}
+```
+## Delete a Card 
+### Deletes an existing card
+* Require Authentication: true
+    * Request
+        * Method: DELETE
+        * URL: /api/cards/<int:id>
+* Body: none 
 
+* Successful Response
+    * Status Code: 200 
+    * Headers:
+    * Content-Type: application/json
+ * Body: 
+```js
+{
+ “message”: “Successfully deleted”
+}
+```
+* Error response: Couldn’t find a Card with the specified id 
+    * Status Code: 404 
+    * Headers: 
+        * Content-Type: application/json
+* Body:
+```js
+{
+ “message”: “Card couldn’t be found”
+}
+```
+# CARD TASKS
+
+### Get all Card Tasks by a Cards’s id
+### Returns all card tasks  that belong to a card by specified id
+
+* Require Authentication: true 
+    * Request: 
+      * Method: GET 
+      * URL: /api/cards/<int:id>/cardtasks
+    * Body: none
+
+* Successful Response
+    * Status Code: 200 
+* Headers: 
+    * Content-Type: application/json
+* Body: 
+```js
+{
+ “Card Tasks” : [
+                 {
+                  ‘id’: 1,
+                  ‘card_id’: 1,
+                  ‘description’ : ‘descriptive text’,
+                  ‘completed’ : ‘boolean’
+                  ‘created_at’: ‘YYYY-MM-DD’
+                  ‘updated_at’: ‘YYYY-MM-DD’
+                  }
+                ]
+}
+```
+## Create a Card Task
+
+### Creates and returns a new Card_Task
+* Require Authentication: true
+    * Request: 
+        * POST 
+        * URL: /api/cards/<int:id>/cardtasks
+    * Headers: 
+        * Content-Type: application/json
+    * Body:
+```js
+{
+ ‘card_id’: 1,
+ ‘description’ : ‘descriptive text’,
+ ‘completed’ : false,
+}
+```
+* Successful Response
+    * Status Code: 201
+* Headers: 
+    * Content-Type: application/json
+* Body: 
+```js
+{
+ ‘card_id’: 1,
+ ‘description’ : ‘descriptive text’,
+ ‘completed’ : ‘false’,
+ ‘created_at’: ‘YYYY-MM-DD’
+ ‘updated_at’: ‘YYYY-MM-DD’
+}
+```
+* Error Response: Body validation
+    * Status Code: 400 
+* Headers:
+    * Content-Type: application/json
+* Body: 
+```js
+{
+ “message”: “Bad Request”,
+ “errors”: {
+	    “description” : “Description is required”
+	   }
+} 
+```
+
+## Edit a Card Task
+
+### Edits and returns an existing Card Task
+* Require Authentication: true
+    * Request: PUT
+    * URL: /api/cardtasks/<int:id>
+    * Headers: 
+       * Content-Type: application/json
+* Body: 
+```js
+{
+      ‘description’: ‘updated description’
+       ‘completed’: ‘boolean’
+      }
+```
+* Successful Response
+    * Status Code: 201
+    * Headers: 
+       * Content-Type: application/json
+* Body:
+```js
+ {
+    “id”: 1,
+    ‘card_id’: 1
+    ‘description’: ‘updated description’ 
+    ‘completed’ : ‘boolean’
+    “created_at”: “YYYY-MM-DD”
+    “updated_at”:  “YYYY-MM-DD”
+   }
+```
 Error Response: Body validation
 Status Code: 400 
 Headers:
 Content-Type: application/json
-Body: {
-“message”: “Bad Request”,
-“errors”: {
-‘title’ : “Title is required”
-‘description’ : ‘Description is required’	
-}
-}
-
-Delete a Card 
-Deletes an existing card
-Require Authentication: true
-Request
-Method: DELETE
-URL: /api/cards/<int:id>
-Body: none 
-
-Successful Response
-Status Code: 200 
-Headers:
-Content-Type: application/json
 Body: 
+```js
 {
-“message”: “Successfully deleted”
+ “message”: “Bad Request”,
+ “errors”: {
+             ‘description’ : ‘Description is required’
+             ‘completed’ : ‘completed is required’	
+            }
 }
+```
+## Delete a Card Task
+### Deletes an existing card task
+* Require Authentication: true
+    * Request
+     * Method: DELETE
+     * URL: /api/cardtasks/<int:id>
+* Body: none 
 
-Error response: Couldn’t find a Card with the specified id 
-Status Code: 404 
-Headers: 
-Content-Type: application/json
-Body: 
+* Successful Response
+    * Status Code: 200 
+    * Headers:
+       * Content-Type: application/json
+* Body: 
 {
-“message”: “Card couldn’t be found”
+ “message”: “Successfully deleted”
 }
 
-CARD TASKS
-
-Get all Card Tasks by a Cards’s id
-Returns all card tasks  that belong to a card by specified id
-
-Require Authentication: true 
-Request: 
-Method: GET 
-URL: /api/cards/<int:id>/cardtasks
-Body: none
-
-Successful Response
-Status Code: 200 
-Headers: 
-Content-Type: application/json
-Body: 
-{
-“Card Tasks” : [
-{
-‘id’: 1,
-‘card_id’: 1,
-‘description’ : ‘descriptive text’,
-‘completed’ : ‘boolean’
-‘created_at’: ‘YYYY-MM-DD’
-‘updated_at’: ‘YYYY-MM-DD’
-}
-]
-
-Create a Card Task
-
-Creates and returns a new Card_Task
-Require Authentication: true
-Request: 
-POST 
-URL: /api/cards/<int:id>/cardtasks
-Headers: 
-Content-Type: application/json
-Body: 
-{
-‘card_id’: 1,
-‘description’ : ‘descriptive text’,
-‘completed’ : false,
-}
-
-Successful Response
-Status Code: 201
-Headers: 
-Content-Type: application/json
-Body: {
-‘card_id’: 1,
-‘description’ : ‘descriptive text’,
-‘completed’ : ‘false’,
-‘created_at’: ‘YYYY-MM-DD’
-‘updated_at’: ‘YYYY-MM-DD’
-}
-
-Error Response: Body validation
-Status Code: 400 
-Headers:
-Content-Type: application/json
-Body: {
-“message”: “Bad Request”,
-“errors”: {
-	“description” : “Description is required”
-	}
-}
-
-
-Edit a Card Task
-
- Edits and returns an existing Card Task
-Require Authentication: true
-Request: PUT
-URL: /api/cardtasks/<int:id>
-Headers: 
-Content-Type: application/json
-Body: {
-‘description’: ‘updated description’
-‘completed’: ‘boolean’
-}
-
-Successful Response
-Status Code: 201
-Headers: 
-Content-Type: application/json
-Body: {
-“id”: 1,
-‘card_id’: 1
-‘description’: ‘updated description’ 
-‘completed’ : ‘boolean’
-“created_at”: “YYYY-MM-DD”
-“updated_at”:  “YYYY-MM-DD”
-}
-
-Error Response: Body validation
-Status Code: 400 
-Headers:
-Content-Type: application/json
-Body: {
-“message”: “Bad Request”,
-“errors”: {
-‘description’ : ‘Description is required’
-‘completed’ : ‘completed is required’	
-}
-}
-
-Delete a Card Task
-Deletes an existing card task
-Require Authentication: true
-Request
-Method: DELETE
-URL: /api/cardtasks/<int:id>
-Body: none 
-
-Successful Response
-Status Code: 200 
-Headers:
-Content-Type: application/json
-Body: 
-{
-“message”: “Successfully deleted”
-}
-
-Error response: Couldn’t find a Card Task with the specified id 
-Status Code: 404 
-Headers: 
-Content-Type: application/json
-Body: 
+* Error response: Couldn’t find a Card Task with the specified id 
+    * Status Code: 404 
+    * Headers: 
+       * Content-Type: application/json
+* Body:
+```js
 {
 “message”: “Card Task couldn’t be found”
 }
+```
+# COMMENTS
 
-COMMENTS
+## Get all Comments by a Cards’s id
+### Returns all comments  that belong to a card by specified id
 
-Get all Comments by a Cards’s id
-Returns all comments  that belong to a card by specified id
+* Require Authentication: true 
+    * Request: 
+    * Method: GET 
+    * URL: /api/cards/<int:id>/comments
+* Body: none
 
-Require Authentication: true 
-Request: 
-Method: GET 
-URL: /api/cards/<int:id>/comments
-Body: none
-
-Successful Response
-Status Code: 200 
-Headers: 
-Content-Type: application/json
-Body: 
+* Successful Response
+    * Status Code: 200 
+    * Headers: 
+       * Content-Type: application/json
+* Body: 
+```js
 {
 “Comments” : [
-{
-‘id’: 1,
-‘User_id’: 1
-‘card_id’: 1,
-‘content’: ‘message content’
-‘description’ : ‘descriptive text’,
-‘created_at’: ‘YYYY-MM-DD’
-‘updated_at’: ‘YYYY-MM-DD’
-]
+              {
+               ‘id’: 1,
+               ‘User_id’: 1
+               ‘card_id’: 1,
+               ‘content’: ‘message content’
+               ‘description’ : ‘descriptive text’,
+               ‘created_at’: ‘YYYY-MM-DD’
+               ‘updated_at’: ‘YYYY-MM-DD’
+               }
+              ]
 }
+```
 
+## Create a Comment
 
-Create a Comment
-
-Creates and returns a new Comment
-Require Authentication: true
-Request: 
-POST 
-URL: /api/cards/<int:id>/comments
-Headers: 
-Content-Type: application/json
-Body: 
+### Creates and returns a new Comment
+* Require Authentication: true
+     * Request: 
+     * POST 
+     * URL: /api/cards/<int:id>/comments
+    * Headers: 
+       * Content-Type: application/json
+* Body: 
+```js
 {
-‘user_id’: 1
+ ‘user_id’: 1
+ ‘card_id’: 1,
+ ‘content’: ‘updated comment content’
+ ‘description’ : ‘updated descriptive text’,
+}
+```
+* Successful Response
+    * Status Code: 201
+    * Headers: 
+       * Content-Type: application/json
+* Body: 
+```js
+{
+‘User_id’: 1
 ‘card_id’: 1,
 ‘content’: ‘updated comment content’
 ‘description’ : ‘updated descriptive text’,
-}
-
-Successful Response
-Status Code: 201
-Headers: 
-Content-Type: application/json
-Body: {
-‘User_id’: 1
-‘card_id’: 1,
-‘content’: ‘updated comment content’
-‘description’ : ‘updated descriptive text’,
 ‘created_at’: ‘YYYY-MM-DD’
 ‘updated_at’: ‘YYYY-MM-DD’
 }
-
-Error Response: Body validation
-Status Code: 400 
-Headers:
-Content-Type: application/json
-Body: {
+```
+* Error Response: Body validation
+    * Status Code: 400 
+    * Headers:
+       * Content-Type: application/json
+* Body: 
+```js
+{
 “message”: “Bad Request”,
 “errors”: {
-	“content” : “Content is required”
-	“description” : “Description is required”
-	}
+	   “content” : “Content is required”
+	   “description” : “Description is required”
+	  }
 }
+```
 
+## Edit a Comment
 
-Edit a Comment
-
- Edits and returns an existing Comment
-Require Authentication: true
-Request: PUT
-URL: /api/comments/<int:id>
-Headers: 
-Content-Type: application/json
-Body: {
-‘content’: ‘message content’
-‘description’ : ‘descriptive text’,
+### Edits and returns an existing Comment
+* Require Authentication: true
+    * Request: PUT
+    * URL: /api/comments/<int:id>
+* Headers: 
+    * Content-Type: application/json
+* Body: 
+```js
+{
+ ‘content’: ‘message content’
+ ‘description’ : ‘descriptive text’,
 }
-
+```
 Successful Response
 Status Code: 201
 Headers: 
