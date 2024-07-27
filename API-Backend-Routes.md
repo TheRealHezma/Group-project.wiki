@@ -320,7 +320,6 @@ User Authentication/Authorization
 “message”: “Board couldn’t be found”
 }
 
-
 ## Add a User to a Board
 ### Adds a user to an existing board
 * Require authentication: true
@@ -411,14 +410,16 @@ Successful Response
 Status Code: 201
 Headers: 
 Content-Type: application/json
-Body: {
-       “id”: 1,
-       ‘board_id’: 1
-	“name”: “a new list”, 
-        “created_at”: “YYYY-MM-DD”
-       “updated_at”:  “YYYY-MM-DD”
-       }
-
+Body: 
+```js
+{
+  “id”: 1,
+  ‘board_id’: 1
+  “name”: “a new list”, 
+  “created_at”: “YYYY-MM-DD”
+  “updated_at”:  “YYYY-MM-DD”
+ }
+```
 * Error Response: Body validation
     * Status Code: 400 
     * Headers:
@@ -492,7 +493,7 @@ Body: {
     * Body:
 ```js
 {
-“message”: “Successfully deleted”
+ “message”: “Successfully deleted”
 }
 
 Error response: Couldn’t find a List with the specified id 
@@ -501,7 +502,7 @@ Headers:
 Content-Type: application/json
 Body: 
 {
-“message”: “List couldn’t be found”
+ “message”: “List couldn’t be found”
 }
 ```
 
@@ -592,8 +593,8 @@ Body:
     * Body: 
 ```js
 {
-‘title’: ‘updated card’
-‘description’: ‘updated description’ 
+ ‘title’: ‘updated card’
+ ‘description’: ‘updated description’ 
 }
 ```
 * Successful Response
@@ -603,12 +604,12 @@ Body:
     * Body: 
 ```js
 {
-“id”: 1,
-‘list_id’: 1
-	“title”: “updated card”,
-‘description’: ‘updated description’ 
-“created_at”: “YYYY-MM-DD”
-“updated_at”:  “YYYY-MM-DD”
+ “id”: 1,
+ ‘list_id’: 1
+ “title”: “updated card”,
+ ‘description’: ‘updated description’ 
+ “created_at”: “YYYY-MM-DD”
+ “updated_at”:  “YYYY-MM-DD”
 }
 ```
 * Error Response: Body validation
@@ -739,9 +740,9 @@ Body:
 * Body: 
 ```js
 {
-      ‘description’: ‘updated description’
-       ‘completed’: ‘boolean’
-      }
+  ‘description’: ‘updated description’
+  ‘completed’: ‘boolean’
+ }
 ```
 * Successful Response
     * Status Code: 201
@@ -784,11 +785,12 @@ Body:
     * Status Code: 200 
     * Headers:
        * Content-Type: application/json
-* Body: 
+* Body:
+```js
 {
  “message”: “Successfully deleted”
 }
-
+```
 * Error response: Couldn’t find a Card Task with the specified id 
     * Status Code: 404 
     * Headers: 
@@ -796,7 +798,7 @@ Body:
 * Body:
 ```js
 {
-“message”: “Card Task couldn’t be found”
+ “message”: “Card Task couldn’t be found”
 }
 ```
 # COMMENTS
@@ -830,7 +832,6 @@ Body:
               ]
 }
 ```
-
 ## Create a Comment
 
 ### Creates and returns a new Comment
@@ -856,12 +857,12 @@ Body:
 * Body: 
 ```js
 {
-‘User_id’: 1
-‘card_id’: 1,
-‘content’: ‘updated comment content’
-‘description’ : ‘updated descriptive text’,
-‘created_at’: ‘YYYY-MM-DD’
-‘updated_at’: ‘YYYY-MM-DD’
+ ‘User_id’: 1
+ ‘card_id’: 1,
+ ‘content’: ‘updated comment content’
+ ‘description’ : ‘updated descriptive text’,
+ ‘created_at’: ‘YYYY-MM-DD’
+ ‘updated_at’: ‘YYYY-MM-DD’
 }
 ```
 * Error Response: Body validation
@@ -871,8 +872,8 @@ Body:
 * Body: 
 ```js
 {
-“message”: “Bad Request”,
-“errors”: {
+ “message”: “Bad Request”,
+ “errors”: {
 	   “content” : “Content is required”
 	   “description” : “Description is required”
 	  }
@@ -894,53 +895,60 @@ Body:
  ‘description’ : ‘descriptive text’,
 }
 ```
-Successful Response
-Status Code: 201
-Headers: 
-Content-Type: application/json
-Body: {
-“id”: 1,
-‘card_id’: 1
-‘description’: ‘updated description’ 
-‘completed’ : ‘boolean’
-“created_at”: “YYYY-MM-DD”
-“updated_at”:  “YYYY-MM-DD”
+* Successful Response
+    * Status Code: 201
+* Headers: 
+    * Content-Type: application/json
+* Body: 
+```js
+{
+ “id”: 1,
+ ‘card_id’: 1
+ ‘description’: ‘updated description’ 
+ ‘completed’ : ‘boolean’
+ “created_at”: “YYYY-MM-DD”
+ “updated_at”:  “YYYY-MM-DD”
 }
-
-Error Response: Body validation
-Status Code: 400 
-Headers:
-Content-Type: application/json
-Body: {
+```
+* Error Response: Body validation
+     * Status Code: 400 
+* Headers:
+     * Content-Type: application/json
+* Body: 
+```js
+{
 “message”: “Bad Request”,
-“errors”: {
-‘description’ : ‘Description is required’
-‘completed’ : ‘completed is required’	
+               “errors”: {
+                          ‘description’ : ‘Description is required’
+                          ‘completed’ : ‘completed is required’	
+                         }
 }
-}
+```
+## Delete a Comment
+### Deletes an existing comment
+* Require Authentication: true
+    * Request
+        * Method: DELETE
+        * URL: /api/comments/<int:id>
+* Body: none 
 
-Delete a Comment
-Deletes an existing comment
-Require Authentication: true
-Request
-Method: DELETE
-URL: /api/comments/<int:id>
-Body: none 
-
-Successful Response
-Status Code: 200 
-Headers:
-Content-Type: application/json
-Body: 
+* Successful Response
+    * Status Code: 200 
+* Headers:
+    * Content-Type: application/json
+* Body:
+```js 
 {
-“message”: “Successfully deleted”
+ “message”: “Successfully deleted”
 }
-
-Error response: Couldn’t find a Comment with the specified id 
-Status Code: 404 
-Headers: 
-Content-Type: application/json
-Body: 
+```
+* Error response: Couldn’t find a Comment with the specified id 
+    * Status Code: 404 
+* Headers: 
+    * Content-Type: application/json
+* Body: 
+```js
 {
-“message”: “Comment couldn’t be found”
+ “message”: “Comment couldn’t be found”
 }
+```
