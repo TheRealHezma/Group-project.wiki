@@ -54,7 +54,7 @@ User Authentication/Authorization
    * Headers: 
        * Content-Type: application/json
    * Body: 
-```js
+```json
 	{
 	“user”: {
 		“id”: 1,
@@ -67,7 +67,7 @@ User Authentication/Authorization
     * Headers: 
        * Content-Type: application/json
     * Body:
-```js
+```json
 {
 “Message”: “Invalid Credentials”
 }
@@ -77,7 +77,7 @@ User Authentication/Authorization
     * Headers: 
        * Content-Type: application/json
     * Body: 
-```js
+```json
 {
 “message”: “Bad Request”
 “errors” : {
@@ -98,7 +98,7 @@ User Authentication/Authorization
    * Headers: 
        * Content-Type: application/json
    * Body: 
-```js
+```json
 {
 “username”: “Demo-User”,
 “email”: “demo@email.com”,
