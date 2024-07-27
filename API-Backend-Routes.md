@@ -54,7 +54,7 @@ User Authentication/Authorization
    * Headers: 
        * Content-Type: application/json
    * Body: 
-```json
+```js
 	{
 	“user”: {
 		“id”: 1,
@@ -67,7 +67,7 @@ User Authentication/Authorization
     * Headers: 
        * Content-Type: application/json
     * Body:
-```json
+```js
 {
 “Message”: “Invalid Credentials”
 }
@@ -77,7 +77,7 @@ User Authentication/Authorization
     * Headers: 
        * Content-Type: application/json
     * Body: 
-```json
+```js
 {
 “message”: “Bad Request”
 “errors” : {
@@ -98,7 +98,7 @@ User Authentication/Authorization
    * Headers: 
        * Content-Type: application/json
    * Body: 
-```json
+```js
 {
 “username”: “Demo-User”,
 “email”: “demo@email.com”,
@@ -112,11 +112,11 @@ User Authentication/Authorization
     * Body: 
 ```js
 {
-			“user” : {
-“id” : 1,
-“email” : “[demo@email.com](mailto:demo@email.com)”,
-“username” : “Demo-User”
-}
+ “user” : {
+           “id” : 1,
+           “email” : “demo@email.com”,
+            “username” : “Demo-User”
+         }
 }
 ```
 * Error Response: User already exists with the specified email
@@ -132,23 +132,25 @@ User Authentication/Authorization
 	}
 }
 ```
-Error Response: User already exists with the specified username
-Status Code: 500
-Headers: 
-Content-Type: application/json
-Body: 
+* Error Response: User already exists with the specified username
+    * Status Code: 500
+    * Headers: 
+       * Content-Type: application/json
+    * Body: 
+```js
 {
 “message”: “User already exists”,
 “errors”: {
 	“email”: “User with that username already exists”
 	}
 }
-
-Error Response: Body validation errors
-Status Code 400 
-Headers: 
-Content-Type: application/json
-Body: 
+```
+* Error Response: Body validation errors
+    * Status Code 400 
+    * Headers: 
+       * Content-Type: application/json
+    * Body:
+```js
 {
 “message”: “Bad Request”
 “errors” : {
@@ -157,7 +159,7 @@ Body:
 	“password” : “Password is required”
 	}
 }
-
+```
 
 # Boards
 
@@ -176,7 +178,7 @@ Body:
     * Body: 
 ```js
 {
-“Boards”: [
+    “Boards”: [
 {
 ‘id’: 1, 
 “owner_id”; 1, 
@@ -200,9 +202,9 @@ Body:
      * Body: 
 ```js
 {
-“owner_id”: 1,
-“name”: “new board”, 
-“description”: “a new description”
+   “owner_id”: 1,
+   “name”: “new board”, 
+   “description”: “a new description”
 }
 ```
 
@@ -215,10 +217,10 @@ Body:
 {
 “id”: 1,
 	“owner_id”: 1,
-“name”: “new board”, 
-“description”: “a new description”. 
-“created_at”: “YYYY-MM-DD”
-“updated_at”:  “YYYY-MM-DD”
+        “name”: “new board”, 
+        “description”: “a new description”. 
+        “created_at”: “YYYY-MM-DD”
+        “updated_at”:  “YYYY-MM-DD”
 }
 ```
 
@@ -229,10 +231,10 @@ Body:
 * Body: 
 ```js
 {
-“message”: “Bad Request”,
-“errors”: {
-“Name”: “Name is required”
-	}
+   “message”: “Bad Request”,
+   “errors”: {
+               “Name”: “Name is required”
+	     }
 }
 ```
 ## Edit a Board
@@ -247,8 +249,8 @@ Body:
     * Body: 
 ```js
 {
-“name”: “updated name”,
-“description”: “updated description”
+   “name”: “updated name”,
+   “description”: “updated description”
 }
 ```
 * Successful Response
@@ -257,14 +259,14 @@ Body:
           * Content-Type: application/json
     * Body: 
 ```js
-{
+   {
 	“id”: 1,
 	“owner_id”: 1,
-“name”: “updated name”, 
-“description”: “updated description”. 
-“created_at”: “YYYY-MM-DD”
-“updated_at”:  “YYYY-MM-DD”
-}
+        “name”: “updated name”, 
+        “description”: “updated description”. 
+        “created_at”: “YYYY-MM-DD”
+        “updated_at”:  “YYYY-MM-DD”
+    }
 ```
 * Error Response: Body validation errors
     * Status Code: 400 
@@ -273,10 +275,10 @@ Body:
     * Body: 
 ```js
 {
-“message”: “Bad Request”,
-“errors”: {
-“Name”: “Name is required”
-	}
+    “message”: “Bad Request”,
+    “errors”: {
+              “Name”: “Name is required”
+	      }
 }
 ```
 * Error Response: Couldn’t find board with the specific id
@@ -290,188 +292,205 @@ Body:
 }
 ```
 
-Delete a Board
-Deletes an existing board
-Require Authentication: true
-Require proper authorization: Board must belong to the current user
-Request
-Method: DELETE
-URL: /api/boards/<int:id>
-Body: none 
+## Delete a Board
+### Deletes an existing board
+* Require Authentication: true
+    * Require proper authorization: Board must belong to the current user
+* Request
+    * Method: DELETE
+    * URL: /api/boards/<int:id>
+ Body: none 
 
-Successful Response
-Status Code: 200 
-Headers:
-Content-Type: application/json
-Body: 
+* Successful Response
+    * Status Code: 200 
+    * Headers:
+       * Content-Type: application/json
+    * Body:
+```js
 {
-“message”: “Successfully deleted”
+   “message”: “Successfully deleted”
 }
-
-Error response: Couldn’t find a Board with the specified id 
-Status Code: 404 
-Headers: 
-Content-Type: application/json
-Body: 
+```
+* Error response: Couldn’t find a Board with the specified id 
+    * Status Code: 404 
+    * Headers: 
+       * Content-Type: application/json
+    * Body: 
 {
 “message”: “Board couldn’t be found”
 }
 
 
-Add a User to a Board
-Adds a user to an existing board
-Require authentication: true
-Request
-Method: POST 
-URL: /api/boards/<int:id>/users
-Headers:
-Content-Type: application/json
-Body: {
+## Add a User to a Board
+### Adds a user to an existing board
+* Require authentication: true
+    * Request
+       * Method: POST 
+       * URL: /api/boards/<int:id>/users
+    * Headers:
+       * Content-Type: application/json
+    * Body: 
+```js
+{
 	“board_id”: 1,
 	“user_id” : 1
 }
-
-Successful response
-Status Code: 200
-Headers: 
-Content-Type: application/json
-Body: 
+```
+* Successful response
+    * Status Code: 200
+    * Headers: 
+       * Content-Type: application/json
+    * Body: 
+```js
+       {
+         “id”: 1, 
+         “board_id”: 1,
+         “user_id”: 1,
+         “created_at”: “YYYY-MM-DD”
+         “updated_at”: “YYYY-MM-DD” 
+         }
+```
+* Error response: Couldn’t find a Board with the specified id 
+    * Status Code: 404 
+    * Headers: 
+       * Content-Type: application/json
+    * Body:
+```js
 {
-“id”: 1, 
-“board_id”: 1,
-“user_id”: 1,
-“created_at”: “YYYY-MM-DD”
-“updated_at”: “YYYY-MM-DD” 
+   “message”: “Board couldn’t be found”
 }
+```
 
-Error response: Couldn’t find a Board with the specified id 
-Status Code: 404 
-Headers: 
-Content-Type: application/json
-Body: 
-{
-“message”: “Board couldn’t be found”
-}
+# LISTS 
 
+## Get all Lists by a Board’s id
+### Returns all lists that belong to a board by specified id
 
-LISTS 
+* Require Authentication: true 
+    * Request: 
+       * Method: GET 
+       * URL: /api/boards/<int:id>/lists
+    * Body: none
 
-Get all Lists by a Board’s id
-Returns all lists that belong to a board by specified id
-
-Require Authentication: true 
-Request: 
-Method: GET 
-URL: /api/boards/<int:id>/lists
-Body: none
-
-Successful Response
-Status Code: 200 
-Headers: 
-Content-Type: application/json
-Body: 
+* Successful Response
+    * Status Code: 200 
+    * Headers: 
+       * Content-Type: application/json
+    * Body: 
+```js
 {
 “Lists” : [
+            {
+             ‘id’: 1,
+             ‘name’: ‘first list’
+             ‘board_id’: 1,
+             ‘created_at’: ‘YYYY-MM-DD’
+              ‘updated_at’: ‘YYYY-MM-DD’
+              }
+            ]
+ }
+```
+
+
+## Create a List
+
+### Creates and returns a new List
+* Require Authentication: true
+   * Request: POST 
+       * URL: /api/boards/<int:id>/lists
+    * Headers: 
+       * Content-Type: application/json
+    * Body: 
+```js
 {
-‘id’: 1,
-‘name’: ‘first list’
-‘board_id’: 1,
-‘created_at’: ‘YYYY-MM-DD’
-‘updated_at’: ‘YYYY-MM-DD’
-]
+   ‘name’: ‘a new list’
+   ‘board_id’: 1 
 }
-
-
-
-Create a List
-
-Creates and returns a new List
-Require Authentication: true
-Request: POST 
-URL: /api/boards/<int:id>/lists
-Headers: 
-Content-Type: application/json
-Body: {
-‘name’: ‘a new list’
-‘board_id’: 1 
-}
-
+```
 Successful Response
 Status Code: 201
 Headers: 
 Content-Type: application/json
 Body: {
-“id”: 1,
-‘board_id’: 1
+       “id”: 1,
+       ‘board_id’: 1
 	“name”: “a new list”, 
-“created_at”: “YYYY-MM-DD”
-“updated_at”:  “YYYY-MM-DD”
+        “created_at”: “YYYY-MM-DD”
+       “updated_at”:  “YYYY-MM-DD”
+       }
+
+* Error Response: Body validation
+    * Status Code: 400 
+    * Headers:
+       * Content-Type: application/json
+    Body: 
+```js
+{
+  “message”: “Bad Request”,
+             “errors”: {
+                        “Name”: “Name is required”
+	               }
 }
+```
 
-Error Response: Body validation
-Status Code: 400 
-Headers:
-Content-Type: application/json
-Body: {
-“message”: “Bad Request”,
-“errors”: {
-“Name”: “Name is required”
-	}
+## Edit a List 
+
+### Edits and returns an existing List
+* Require Authentication: true
+    * Request: PUT
+    * URL: /api/lists/<int:id>
+    * Headers: 
+       * Content-Type: application/json
+    * Body: 
+```js
+{
+  ‘name’: ‘updated list’
+  ‘board_id’: 1 
 }
- 
-
-Edit a List 
-
-Edits and returns an existing List
-Require Authentication: true
-Request: PUT
-URL: /api/lists/<int:id>
-Headers: 
-Content-Type: application/json
-Body: {
-‘name’: ‘updated list’
-‘board_id’: 1 
+```
+* Successful Response
+    * Status Code: 201
+    * Headers: 
+      * Content-Type: application/json
+    * Body: 
+```js
+{
+  “id”: 1,
+  ‘board_id’: 1
+  “name”: “updated list”, 
+  “created_at”: “YYYY-MM-DD”
+  “updated_at”:  “YYYY-MM-DD”
 }
-
-Successful Response
-Status Code: 201
-Headers: 
-Content-Type: application/json
-Body: {
-“id”: 1,
-‘board_id’: 1
-	“name”: “updated list”, 
-“created_at”: “YYYY-MM-DD”
-“updated_at”:  “YYYY-MM-DD”
+```
+* Error Response: Body validation
+    * Status Code: 400 
+    * Headers:
+       * Content-Type: application/json
+    * Body: 
+```js
+{
+  “message”: “Bad Request”,
+   “errors”: {
+               “Name”: “Name is required”
+	      }
 }
-
-Error Response: Body validation
-Status Code: 400 
-Headers:
-Content-Type: application/json
-Body: {
-“message”: “Bad Request”,
-“errors”: {
-“Name”: “Name is required”
-	}
-}
+```
 
 
+## Delete a List  
+### Deletes an existing list
+* Require Authentication: true
+   * Request
+   * Method: DELETE
+   * URL: /api/lists/<int:id>
+* Body: none 
 
-Delete a List  
-Deletes an existing list
-Require Authentication: true
-
-Request
-Method: DELETE
-URL: /api/lists/<int:id>
-Body: none 
-
-Successful Response
-Status Code: 200 
-Headers:
-Content-Type: application/json
-Body: 
+* Successful Response
+    * Status Code: 200 
+    * Headers:
+       * Content-Type: application/json
+    * Body:
+```js
 {
 “message”: “Successfully deleted”
 }
@@ -484,12 +503,12 @@ Body:
 {
 “message”: “List couldn’t be found”
 }
+```
 
+# CARDS
 
-CARDS
-
-Get all Cards by a Lists’s id
-Returns all cards that belong to a list by specified id
+## Get all Cards by a Lists’s id
+### Returns all cards that belong to a list by specified id
 
 Require Authentication: true 
 Request: 
