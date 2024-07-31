@@ -511,17 +511,18 @@ Body:
 ## Get all Cards by a Lists’s id
 ### Returns all cards that belong to a list by specified id
 
-Require Authentication: true 
-Request: 
-Method: GET 
-URL: /api/lists/<int:id>/cards
-Body: none
+* Require Authentication: true 
+    * Request: 
+       * Method: GET 
+       * URL: /api/lists/<int:id>/cards
+    * Body: none
 
-Successful Response
-Status Code: 200 
-Headers: 
-Content-Type: application/json
-Body: 
+* Successful Response
+    * Status Code: 200 
+    * Headers: 
+       * Content-Type: application/json
+    * Body: 
+```js
 {
 “Cards” : [
            {
@@ -534,7 +535,7 @@ Body:
             }
           ]
   }
-
+```
 
 ## Create a Card
 
