@@ -175,8 +175,9 @@ User Authentication/Authorization
         * Status Code: 200 
     * Headers: 
         * Content-Type: application/json
-    * Body: 
+    * Body:
 
+```js
 {
     “Boards”: [
 {
@@ -206,7 +207,7 @@ User Authentication/Authorization
         * Content-Type: application/json
     * Body: 
 
-      ``` js 
+``` js 
 {
 ‘id’: 1, 
 “owner_id”; 1, 
@@ -346,10 +347,13 @@ User Authentication/Authorization
     * Status Code: 404 
     * Headers: 
        * Content-Type: application/json
-    * Body: 
+    * Body:
+
+```js
 {
 “message”: “Board couldn’t be found”
 }
+```
 
 ## Add a User to a Board
 ### Adds a user to an existing board
