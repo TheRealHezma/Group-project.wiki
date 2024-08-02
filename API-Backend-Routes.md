@@ -159,7 +159,7 @@ User Authentication/Authorization
 	“password” : “Password is required”
 	}
 }
-```
+```js
 
 # Boards
 
@@ -176,7 +176,7 @@ User Authentication/Authorization
     * Headers: 
         * Content-Type: application/json
     * Body: 
-```js
+
 {
     “Boards”: [
 {
