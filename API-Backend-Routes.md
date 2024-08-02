@@ -191,6 +191,37 @@ User Authentication/Authorization
 }
 ```
 
+## Get Board details by board id
+
+### Returns the details of a specific board 
+*Require Authentication: true
+   *Request
+       *Method: GET
+       *URL: '/api/boards/<int:id>
+       *Body: none
+
+      * Successful Response 
+        * Status Code: 200 
+    * Headers: 
+        * Content-Type: application/json
+    * Body: 
+
+      ``` js 
+{
+‘id’: 1, 
+“owner_id”; 1, 
+“name”: “my-first-board”,
+“description”: “The first of many boards to be made”,
+“created_at”: “YYYY-DD-MM”“,
+“updated_at”: “YYYY-DD-MM”
+}
+
+```
+
+
+
+
+
 ## Create a Board
 
 ### Creates and returns a new board
